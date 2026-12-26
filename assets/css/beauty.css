@@ -1,0 +1,106 @@
+/* =========================================================================
+   بخش‌های مخصوص فروشگاه آرایشی
+   همه‌ی رنگ‌ها از متغیرهای قالب می‌آیند؛ حالت تاریک خودکار درست می‌شود.
+   ========================================================================= */
+
+/* روش مصرف در صفحه‌ی محصول */
+.sv-steps { display: grid; gap: .75rem; margin-top: 1rem; counter-reset: sv; list-style: none; padding: 0; }
+.sv-steps li { counter-increment: sv; display: flex; align-items: center; gap: .85rem; padding: .85rem 1rem; border-radius: 16px; background: rgb(var(--c-surface-2) / .55); }
+.sv-steps li::before { content: counter(sv, persian); flex: none; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: rgb(var(--c-primary)); color: rgb(var(--c-on-primary)); font-weight: 700; }
+html[dir="ltr"] .sv-steps li::before { content: counter(sv); }
+.sv-ing { margin-top: .75rem; color: rgb(var(--c-muted)); line-height: 2; }
+
+/* نشان ۴۰۴ */
+.nf-moon--rokhara { filter: none; }
+
+/* روتین‌یاب */
+.sv-finder { display: grid; gap: 1.5rem; padding-bottom: 4rem; }
+@media (min-width: 1024px) { .sv-finder { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: start; } }
+.sv-form, .sv-result { background: rgb(var(--c-surface)); border: 1px solid rgb(var(--c-line)); border-radius: 26px; padding: clamp(1.1rem, 2.5vw, 2rem); }
+.sv-form { display: grid; gap: 1.6rem; }
+.sv-q { border: 0; padding: 0; margin: 0; min-width: 0; }
+.sv-q legend { display: flex; align-items: center; gap: .6rem; font-weight: 700; margin-bottom: .8rem; }
+.sv-q legend b { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); }
+.sv-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .7rem; }
+.sv-opts label { position: relative; cursor: pointer; }
+.sv-opts input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; cursor: pointer; }
+.sv-opts span { display: grid; gap: .15rem; padding: .85rem 1.1rem; border-radius: 16px; border: 1.5px solid rgb(var(--c-line)); transition: border-color .25s, background-color .25s; }
+.sv-opts small { color: rgb(var(--c-muted)); }
+.sv-opts label:hover span { border-color: rgb(var(--c-primary) / .5); }
+.sv-opts input:checked + span { border-color: rgb(var(--c-primary)); background: rgb(var(--tone-1)); }
+.sv-opts input:focus-visible + span { outline: 2px solid rgb(var(--c-focus)); outline-offset: 2px; }
+.sv-note { font-size: .82rem; color: rgb(var(--c-muted)); }
+.sv-list { display: grid; gap: .75rem; margin: 1rem 0; padding: 0; list-style: none; }
+.sv-list .look-item small { display: block; color: rgb(var(--c-accent-ink)); font-weight: 600; }
+.sv-list .look-item img { object-fit: cover; }
+@media (prefers-reduced-motion: reduce) { .sv-opts span { transition: none; } }
+
+/* پاسخ فروشگاه زیر نظر، نتیجه‌ی پیگیری سفارش و ردیف تخفیف */
+.sv-reply { margin-top: .6rem; padding: .7rem .9rem; border-radius: 14px; background: rgb(var(--c-surface-2) / .6); font-size: .9rem; }
+.sv-track { display: grid; gap: .4rem; margin-top: 1rem; padding: 1rem 1.2rem; border-radius: 18px; background: rgb(var(--tone-1)); }
+.order-summary .sv-discount dd { color: rgb(var(--c-accent-ink)); }
+
+/* دایره‌های دسته‌بندی صفحه‌ی اصلی با رنگ همین قالب */
+.demo-rokhara .cat-bubble-icon { background: linear-gradient(135deg, rgb(var(--c-primary)), rgb(var(--c-topbar))); }
+.demo-rokhara .cat-bubble-ring { background: conic-gradient(from 210deg, rgb(var(--c-primary)), #D9B36A, #EE9DB2, rgb(var(--c-primary))); }
+
+/* خط مراحل سفارش: از هر مرحله به مرحله‌ی قبل کشیده می‌شود و از صفحه بیرون نمی‌زند */
+.demo-rokhara .order-timeline li { text-align: center; }
+.demo-rokhara .order-timeline li::before { inset-inline-start: calc(-50% + .6rem); width: calc(100% - .7rem); }
+
+/* منوی افقی حساب کاربری در گوشی داخل خودش اسکرول می‌خورد و صفحه را پهن نمی‌کند */
+.demo-rokhara .account-side { grid-template-columns: minmax(0, 1fr); }
+
+/* کارت‌های «نوع پوست» در حالت تاریک */
+.demo-rokhara[data-theme="dark"] .style-card { background: rgb(var(--c-surface)); border-color: rgb(var(--c-line)); }
+.demo-rokhara[data-theme="dark"] .style-card span { background: transparent; color: rgb(var(--c-ink)); }
+
+/* خوانایی چند نوشته‌ی کوچک در حالت تاریک */
+.demo-rokhara[data-theme="dark"] :is(.offer-body .offer-btn:not(:hover), .knit-kicker, .b-eyebrow--chip) { color: rgb(var(--c-primary-ink)); }
+.demo-rokhara .b-feat { --f-line: 150 50 84; }
+.demo-rokhara[data-theme="dark"] .b-feat { --f-line: 244 168 188; }
+.demo-rokhara[data-theme="dark"] .c-amaze:not(.am-x, .c-amaze--ink) .c-amaze-cd :is(span, strong) { color: #17332a !important; }
+.demo-rokhara[data-theme="dark"] .offer-off small { color: #fff; }
+
+/* تقسیم رنگ‌ها: هر چیزی که «خرید» است سبز، جزئیات و تخفیف صورتی، زمینه کرم */
+.demo-rokhara .logo-mark { color: rgb(var(--c-primary)); }
+.demo-rokhara .site-footer .logo-mark, .demo-rokhara footer .logo-mark { color: #e9c9a4; }
+.demo-rokhara[data-theme="dark"] .logo-mark { color: rgb(var(--c-primary-ink)); }
+.demo-rokhara body .p-card .p-foot :is(.p-add, .p-add-mini) { background: rgb(var(--tone-3)); color: rgb(var(--c-topbar)); }
+.demo-rokhara[data-theme="dark"] body .p-card .p-foot :is(.p-add, .p-add-mini) { color: rgb(var(--c-primary-ink)); }
+.demo-rokhara body .p-card .p-foot :is(.p-add, .p-add-mini):is(:hover, .is-added) { background: rgb(var(--c-primary)); color: #fff; }
+/* فروشگاه چهار ستونه: دکمه‌ی کارت باریک است و فقط آیکن دارد تا نوشته بریده نشود */
+@media (min-width: 1024px) and (max-width: 1599px) {
+  .demo-rokhara body [data-shop-grid] .p-card .p-foot .p-add { width: 2.6rem; padding: 0; justify-content: center; }
+  .demo-rokhara body [data-shop-grid] .p-card .p-foot .p-add [data-cart-label] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+.demo-rokhara .b-news { background: linear-gradient(115deg, rgb(var(--c-topbar)), rgb(var(--c-primary))); }
+.demo-rokhara .offer-kicker { opacity: 1; }
+.demo-rokhara[data-theme="dark"] :is(.dl-price .num, .dl-price .num-sep) { color: rgb(var(--c-accent-ink)); }
+.demo-rokhara[data-theme="dark"] :is(.offer-off, .offer-off small) { color: #fff; }
+.demo-rokhara .offer-kicker { color: #fde7ec; }
+.demo-rokhara .offer-body:not(:has(.offer-cd)) .offer-kicker { color: rgb(var(--c-accent-ink)); }
+
+/* کاشی «محصولات تازه»: سایه‌ی پشت نوشته تا بالای متن می‌رسد */
+.demo-rokhara .picks-spot::after { background: linear-gradient(to top, rgb(12 34 27 / .92), rgb(12 34 27 / .72) 55%, rgb(12 34 27 / .25) 85%, transparent); }
+
+/* نسخه‌ی چپ‌چین: راهنمای فیلد ایمیل از چپ شروع شود و نام انگلیسی کوتاه نشود */
+html.demo-rokhara[dir="ltr"] :is(input, textarea)[dir="ltr"], html.demo-rokhara[dir="ltr"] :is(input, textarea)[dir="ltr"]::placeholder { direction: ltr; text-align: left; }
+@media (max-width: 639px) {
+  html.demo-rokhara[dir="ltr"] body .p-card .p-title { -webkit-line-clamp: 2; font-size: .9rem; }
+  html.demo-rokhara[dir="ltr"] .p-card .rating { flex-wrap: nowrap; white-space: nowrap; font-size: .72rem; gap: .2rem; }
+  html.demo-rokhara[dir="ltr"] .picks-tabs .tab { white-space: nowrap; padding-inline: .6rem; }
+}
+
+/* عکس میان متن مقاله */
+.article-photo { margin: 1.5rem 0; }
+.article-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 18px; }
+
+/* عکس‌های واقعی: قاب کامل پر می‌شود و رنگ زمینه روی عکس نمی‌افتد */
+html.demo-rokhara body :is(.dl-arch, .dl-thumb, .b-feat-media, .tone-blend, .b-circle) img, html.demo-rokhara body img.tone-blend { mix-blend-mode: normal !important; }
+html.demo-rokhara body .dl-arch img { inset: 8px 8px 0; width: calc(100% - 16px); height: calc(100% - 8px); object-fit: cover; object-position: center; border-radius: 999px 999px 0 0; }
+html.demo-rokhara body .b-feat-media img { padding: 0; object-fit: cover; border-radius: inherit; }
+html.demo-rokhara body .b-feat-picks img { padding: 0; object-fit: cover; }
+html.demo-rokhara body .c-amaze .c-am-media img { object-fit: cover; }
+/* سایه‌ی کاشی «محصولات تازه» فقط پشت نوشته است تا عکس دیده شود */
+.demo-rokhara .picks-spot::after { background: linear-gradient(to top, rgb(12 34 27 / .92), rgb(12 34 27 / .74) 11rem, rgb(12 34 27 / .3) 17rem, transparent 23rem); }
