@@ -122,7 +122,7 @@
 <div class="topbar" id="top">
   
   <!-- دو گروه یکسان، هر کدام دست‌کم به پهنای صفحه؛ با جابه‌جایی به اندازه‌ی یک گروه، حرکت بی‌وقفه و بی‌پایان است -->
-  <div class="topbar-marquee" aria-label="Announcements">
+  <div class="topbar-marquee" role="group" aria-label="Announcements">
     <div class="topbar-track">
 
       <ul role="list" class="topbar-group"><li><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg>Free shipping on orders over $100</li><li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Authenticity guaranteed on every product</li><li><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>A free sample with every order</li><li><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Clear expiry date on every product</li><li><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg>Free routine advice, daily 9 to 21</li><li><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>Code ROKH10 for 10% off your first order</li></ul>
@@ -577,12 +577,12 @@
     <div class="auth-split">
       <div class="auth-card au-card">
         <div class="au-tabs" role="tablist" aria-label="Sign in or register">
-          <button type="button" role="tab" class="au-tab" aria-selected="true" data-auth-go="login">Sign in</button>
-          <button type="button" role="tab" class="au-tab" aria-selected="false" data-auth-go="register">Sign up</button>
+          <button type="button" role="tab" class="au-tab" aria-selected="true" id="au-tab-login" aria-controls="au-login" data-auth-go="login">Sign in</button>
+          <button type="button" role="tab" class="au-tab" aria-selected="false" id="au-tab-register" aria-controls="au-register" data-auth-go="register">Sign up</button>
         </div>
 
         <!-- ورود -->
-        <section class="au-panel" data-auth-panel="login">
+        <section class="au-panel" role="tabpanel" id="au-login" aria-labelledby="au-tab-login" data-auth-panel="login">
           <form class="auth-form" data-validate novalidate>
             <h2 class="au-title">Welcome back</h2>
             <p class="au-sub">Sign in to track orders and see your wishlist.</p>
@@ -609,7 +609,7 @@
         </section>
 
         <!-- ثبت‌نام -->
-        <section class="au-panel" data-auth-panel="register" hidden>
+        <section class="au-panel" role="tabpanel" id="au-register" aria-labelledby="au-tab-register" data-auth-panel="register" hidden>
           <form class="auth-form" data-validate novalidate>
             <h2 class="au-title">Create a new account</h2>
             <p class="au-sub">It takes under a minute, and you get 10% off your first order.</p>

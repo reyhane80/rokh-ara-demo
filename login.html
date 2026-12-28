@@ -122,7 +122,7 @@
 <div class="topbar" id="top">
   
   <!-- دو گروه یکسان، هر کدام دست‌کم به پهنای صفحه؛ با جابه‌جایی به اندازه‌ی یک گروه، حرکت بی‌وقفه و بی‌پایان است -->
-  <div class="topbar-marquee" aria-label="اطلاعیه‌ها">
+  <div class="topbar-marquee" role="group" aria-label="اطلاعیه‌ها">
     <div class="topbar-track">
 
       <ul role="list" class="topbar-group"><li><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg>ارسال رایگان برای خریدهای بالای ۲ میلیون تومان</li><li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>ضمانت اصالت همه‌ی محصولات</li><li><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>نمونه‌ی رایگان همراه هر سفارش</li><li><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>تاریخ انقضای روشن روی هر محصول</li><li><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg>مشاوره‌ی رایگان روتین، هر روز ۹ تا ۲۱</li><li><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>کد ‎ROKH10‎ برای ۱۰٪ تخفیف اولین خرید</li></ul>
@@ -577,12 +577,12 @@
     <div class="auth-split">
       <div class="auth-card au-card">
         <div class="au-tabs" role="tablist" aria-label="ورود یا ثبت‌نام">
-          <button type="button" role="tab" class="au-tab" aria-selected="true" data-auth-go="login">ورود</button>
-          <button type="button" role="tab" class="au-tab" aria-selected="false" data-auth-go="register">ثبت‌نام</button>
+          <button type="button" role="tab" class="au-tab" aria-selected="true" id="au-tab-login" aria-controls="au-login" data-auth-go="login">ورود</button>
+          <button type="button" role="tab" class="au-tab" aria-selected="false" id="au-tab-register" aria-controls="au-register" data-auth-go="register">ثبت‌نام</button>
         </div>
 
         <!-- ورود -->
-        <section class="au-panel" data-auth-panel="login">
+        <section class="au-panel" role="tabpanel" id="au-login" aria-labelledby="au-tab-login" data-auth-panel="login">
           <form class="auth-form" data-validate novalidate>
             <h2 class="au-title">خوش برگشتید</h2>
             <p class="au-sub">برای پیگیری سفارش‌ها و دیدن علاقه‌مندی‌ها وارد شوید.</p>
@@ -609,7 +609,7 @@
         </section>
 
         <!-- ثبت‌نام -->
-        <section class="au-panel" data-auth-panel="register" hidden>
+        <section class="au-panel" role="tabpanel" id="au-register" aria-labelledby="au-tab-register" data-auth-panel="register" hidden>
           <form class="auth-form" data-validate novalidate>
             <h2 class="au-title">ساخت حساب جدید</h2>
             <p class="au-sub">کمتر از یک دقیقه؛ و ۱۰٪ تخفیف اولین خرید هدیه‌ی شماست.</p>
