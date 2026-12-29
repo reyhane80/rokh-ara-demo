@@ -4,7 +4,7 @@
 
 /* ---------- پنجره ---------- */
 .qp { width: min(46rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: 0; border-radius: 28px; background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); box-shadow: 0 30px 70px -30px rgb(0 0 0 / .55); overflow: auto; }
-.qp::backdrop { background: rgb(9 19 15 / .45); backdrop-filter: blur(3px); }
+.qp::backdrop { background: rgb(19 9 13 / .45); backdrop-filter: blur(3px); }
 .qp-box { position: relative; display: grid; grid-template-columns: 15rem minmax(0, 1fr); }
 .qp-close { position: absolute; top: .75rem; inset-inline-end: .75rem; z-index: 2; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: rgb(var(--c-surface)); border: 1px solid rgb(var(--c-line)); color: rgb(var(--c-ink)); }
 .qp-close .icon { width: 1.1rem; height: 1.1rem; }

@@ -1,0 +1,574 @@
+/* =========================================================================
+   چیدمان و جزئیات گرافیکی رخ آرا
+   این فایل آخر از همه بارگذاری می‌شود. رنگ مستقیم ندارد: همه از متغیرهای --c-* و --tone-*
+   می‌آیند، پس با عوض کردن پالت در style.css و dark.css همه‌ی بخش‌ها با هم عوض می‌شوند.
+   ۱) پایه  ۲) هدر و منو  ۳) هیرو  ۴) دسته‌ها  ۵) کارت محصول  ۶) روتین چهار مرحله‌ای
+   ۷) بنر سرم، نوع پوست و روتین‌یاب کوچک  ۸) مجله  ۹) فوتر  ۱۰) صفحه‌های داخلی  ۱۱) طرح ۲ و ۳ و حساب کاربری
+   ۱۲) تبلت  ۱۳) خوانایی
+   ========================================================================= */
+
+/* ---------- ۱) پایه ---------- */
+html.demo-rokhara body {
+  --sp-section: clamp(2.25rem, 4.2vw, 3.75rem);
+}
+html.demo-rokhara body .section { padding-block: var(--sp-section); }
+html.demo-rokhara body .section.pt-0 { padding-top: 0; }
+html.demo-rokhara {
+  --art-rose: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-100 -100 200 200' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(0.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(45.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(90.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(135.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(180.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(225.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(270.0)'/%3E%3Cpath d='M0 0C-30 -33 -30 -76 0 -95C30 -76 30 -33 0 0' transform='rotate(315.0)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(22.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(67.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(112.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(157.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(202.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(247.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(292.5)'/%3E%3Cpath d='M0 0C-20 -22 -20 -50 0 -62C20 -50 20 -22 0 0' transform='rotate(337.5)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(0.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(45.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(90.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(135.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(180.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(225.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(270.0)'/%3E%3Cpath d='M0 0C-11 -12 -11 -27 0 -34C11 -27 11 -12 0 0' transform='rotate(315.0)'/%3E%3Ccircle r='6'/%3E%3C/svg%3E");
+  --art-twig: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 245' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M60 238C52 170 60 90 92 8'/%3E%3Cg transform='translate(58 205) rotate(-62)'%3E%3Cpath d='M0 0C-16 -18 -14 -42 0 -52C14 -42 16 -18 0 0M0 0V-36'/%3E%3C/g%3E%3Cg transform='translate(57 190) rotate(48)'%3E%3Cpath d='M0 0C-17 -20 -15 -45 0 -56C15 -45 17 -20 0 0M0 0V-39'/%3E%3C/g%3E%3Cg transform='translate(57 160) rotate(-58)'%3E%3Cpath d='M0 0C-17 -20 -15 -45 0 -56C15 -45 17 -20 0 0M0 0V-39'/%3E%3C/g%3E%3Cg transform='translate(60 142) rotate(46)'%3E%3Cpath d='M0 0C-17 -20 -15 -45 0 -56C15 -45 17 -20 0 0M0 0V-39'/%3E%3C/g%3E%3Cg transform='translate(63 115) rotate(-52)'%3E%3Cpath d='M0 0C-16 -18 -14 -42 0 -52C14 -42 16 -18 0 0M0 0V-36'/%3E%3C/g%3E%3Cg transform='translate(68 96) rotate(50)'%3E%3Cpath d='M0 0C-14 -17 -12 -38 0 -48C12 -38 14 -17 0 0M0 0V-34'/%3E%3C/g%3E%3Cg transform='translate(74 72) rotate(-46)'%3E%3Cpath d='M0 0C-13 -15 -11 -34 0 -42C11 -34 13 -15 0 0M0 0V-29'/%3E%3C/g%3E%3Cg transform='translate(80 54) rotate(48)'%3E%3Cpath d='M0 0C-11 -13 -9 -29 0 -36C9 -29 11 -13 0 0M0 0V-25'/%3E%3C/g%3E%3Cpath d='M92 8c-9 8-10 20-3 28 9-7 11-19 3-28Z'/%3E%3C/svg%3E");
+  --art-drops: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 104' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M40 8C22 34 12 50 12 66a28 28 0 0 0 56 0C68 50 58 34 40 8Z'/%3E%3Cpath d='M25 68a15 15 0 0 0 12 14'/%3E%3Cpath d='M96 52c-9 13-14 21-14 29a14 14 0 0 0 28 0c0-8-5-16-14-29ZM88 6c-5 8-8 13-8 17a8 8 0 0 0 16 0c0-4-3-9-8-17Z'/%3E%3C/svg%3E");
+  --panel: 32px; /* گردی کادرهای بزرگ */
+  --card-r: 24px; /* گردی کارت‌ها */
+  --slow: .55s cubic-bezier(.22, 1, .36, 1);
+  --sp-section: clamp(2.25rem, 4.2vw, 3.75rem);
+  --card-bg: var(--c-surface);
+  --card-line: rgb(var(--c-line));
+  --logo-face: 255 236 241;
+  --logo-petal: var(--c-gold);
+}
+/* خط‌نگاره‌ی تزئینی: هر المان با کلاس art و یکی از سه نقش بالا */
+.art { position: absolute; z-index: -1; pointer-events: none; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art, var(--art-rose)) center / contain no-repeat; mask: var(--art, var(--art-rose)) center / contain no-repeat; }
+html.demo-rokhara body :is(.p-card, .post-card, .style-card, .oc, .c-am, .btn, .icon-btn, .p-tool, .cat-bubble-ring) { transition: transform var(--slow), box-shadow var(--slow), border-color .35s ease, background-color .35s ease, color .25s ease; }
+
+/* ---------- ۲) هدر و منو ---------- */
+html.demo-rokhara .site-header { border-bottom-color: rgb(var(--c-line)); }
+html.demo-rokhara .logo { gap: .7rem; }
+html.demo-rokhara .logo-mark { width: 2.75rem; height: 3.2rem; color: rgb(var(--c-primary)); }
+html.demo-rokhara .logo-name { font-size: 1.75rem; font-weight: 900; line-height: 1.15; letter-spacing: -.02em; }
+html.demo-rokhara .logo-tag { margin-top: .15rem; font-size: .74rem; font-weight: 600; color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara .site-footer .logo-mark { color: rgb(var(--c-soft)); --logo-face: var(--c-footer); --logo-petal: var(--c-accent); }
+html.demo-rokhara .site-footer .logo-tag { color: rgb(var(--c-footer-muted)); }
+@media (min-width: 1024px) {
+  html.demo-rokhara .header-main { min-height: 5.25rem; grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(1.5rem, 3.5vw, 3.5rem); }
+  html.demo-rokhara .header-search { max-width: none; justify-self: stretch; }
+  html.demo-rokhara .header-search .search-field { display: flex; align-items: center; height: 3.1rem; padding: .3rem; padding-inline-start: 1.25rem; border: 1px solid rgb(var(--c-line)); border-radius: 99px; background: rgb(var(--c-surface)); }
+  html.demo-rokhara .header-search .search-field:focus-within { border-color: rgb(var(--c-accent)); box-shadow: 0 0 0 3px rgb(var(--c-accent) / .16); }
+  html.demo-rokhara .header-search input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: none; font-size: .95rem; outline: 0; box-shadow: none; }
+  html.demo-rokhara .header-search button { position: static; display: grid; place-items: center; flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: rgb(var(--c-primary)); color: #fff; transform: none; }
+  html.demo-rokhara .header-search button:hover { background: rgb(var(--c-deep)); }
+  html.demo-rokhara .header-actions { gap: .45rem; }
+  html.demo-rokhara .header-actions .icon-btn { width: 2.75rem; height: 2.75rem; border-radius: 50%; background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); }
+  html.demo-rokhara .header-actions .icon-btn:hover { background: rgb(var(--c-primary)); color: #fff; }
+  html.demo-rokhara .header-actions [data-cart-open] { background: rgb(var(--c-primary)); color: #fff; }
+  html.demo-rokhara .header-actions [data-cart-open]:hover { background: rgb(var(--c-deep)); }
+  html.demo-rokhara .main-nav { border-top: 0; background: rgb(var(--tone-1)); }
+  html.demo-rokhara body .main-nav-list { justify-content: flex-start; gap: 0; }
+  html.demo-rokhara body .main-nav-item:first-child .main-nav-link { padding-inline-start: 0; }
+  html.demo-rokhara body .main-nav-item:first-child .main-nav-link::after { inset-inline-start: 0; }
+  html.demo-rokhara body .main-nav-item--cta { position: static; margin-inline-start: auto; transform: none; }
+  html.demo-rokhara body .main-nav-link > .icon:first-child { color: rgb(var(--c-accent-ink)); }
+  html.demo-rokhara body .nav-cta, html.demo-rokhara body .nav-cta:hover { border: 0; background: rgb(var(--c-primary)); box-shadow: none; animation: none; }
+  html.demo-rokhara body .nav-cta:hover { background: rgb(var(--c-deep)); }
+  html.demo-rokhara body .nav-cta-badge { background: #fff; color: rgb(var(--c-deep)); }
+  html.demo-rokhara[data-theme="dark"] .header-actions .icon-btn:not(:hover, [data-cart-open]) { color: rgb(var(--c-primary-ink)); }
+  html.demo-rokhara[data-theme="dark"] body .nav-cta-badge { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+}
+html.demo-rokhara .nav-tag { background: rgb(var(--c-accent)); color: #fff; border-radius: 99px; padding-inline: .5rem; }
+html.demo-rokhara[data-theme="dark"] .nav-tag { background: rgb(var(--c-primary)); color: #fff; }
+/* مگامنو: ستون‌ها تا پایین پر می‌شوند */
+html.demo-rokhara .mega-inner { gap: 2rem; }
+@media (min-width: 1024px) {
+  html.demo-rokhara .mega-columns { grid-template-columns: 1fr 1fr 1.35fr; grid-template-rows: auto 1fr auto; gap: 1.25rem 2rem; align-content: stretch; }
+  html.demo-rokhara .mega-columns > .mega-head { grid-column: 1 / -1; grid-row: 1; }
+  html.demo-rokhara .mega-columns > .mega-col { grid-row: 2; }
+  html.demo-rokhara .mega-columns > .mega-featured { grid-column: 3; grid-row: 2 / span 2; }
+  html.demo-rokhara .mega-columns > .mega-perks { grid-column: 1 / span 2; grid-row: 3; }
+  html.demo-rokhara .mega-promos { align-self: stretch; }
+  html.demo-rokhara .mega-promos .promo-card { height: 100%; }
+  html.demo-rokhara .mega-promos .promo-card img { height: 100%; aspect-ratio: auto; }
+}
+html.demo-rokhara .mega-col-title { color: rgb(var(--c-accent-ink)); font-size: .88rem; }
+html.demo-rokhara body .mega-featured a, html.demo-rokhara body .mega-perks a, html.demo-rokhara body .mega-perks li:nth-child(2) a { border: 1px solid rgb(var(--c-line)); background: rgb(var(--tone-3)); }
+html.demo-rokhara body :is(.mega-featured, .mega-perks) a:hover { border-color: rgb(var(--c-accent)); background: rgb(var(--tone-1)); }
+html.demo-rokhara .mega-perk-ic { background: rgb(var(--c-surface)); color: rgb(var(--c-accent-ink)); }
+
+/* ---------- ۳) هیرو: مزایا زیر متن، بدون کادر؛ آینه تا پایین بخش ---------- */
+html.demo-rokhara .fh--mirror { position: relative; isolation: isolate; padding-bottom: 0; background: radial-gradient(60% 90% at 22% 40%, rgb(var(--c-deep-2)), transparent 75%), rgb(var(--c-deep)); }
+html.demo-rokhara .fh--mirror::before { content: ""; position: absolute; z-index: -1; inset-block-start: -9rem; inset-inline-end: -8rem; width: 38rem; aspect-ratio: 1; background: rgb(var(--c-soft) / .13); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .fh--mirror .fh-perks { display: flex; flex-wrap: wrap; gap: .9rem clamp(1rem, 2.4vw, 2.25rem); margin: 0; padding: 1.25rem 0 clamp(1.5rem, 3vw, 2.5rem); border: 0; border-top: 1px solid rgb(255 255 255 / .16); border-radius: 0; background: none; }
+html.demo-rokhara body .fh--mirror .fh-perks li { display: flex; flex: 1 1 auto; flex-direction: row; align-items: center; justify-content: flex-start; gap: .7rem; padding: 0; border: 0; background: none; text-align: start; }
+html.demo-rokhara body .fh--mirror .fh-perks li > span:last-child { justify-items: start; }
+html.demo-rokhara body .fh--mirror .fh-perk-icon { display: grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; border: 1px solid rgb(var(--c-gold) / .7); border-radius: 50%; background: none; color: rgb(var(--c-gold)); }
+html.demo-rokhara body .fh--mirror .fh-perks strong { font-size: .95rem; white-space: nowrap; }
+html.demo-rokhara body .fh--mirror .fh-perks small { font-size: .78rem; white-space: nowrap; }
+@media (min-width: 640px) {
+  html.demo-rokhara .fh--mirror .fh-grid { grid-template-rows: 1fr auto; }
+  html.demo-rokhara .fh--mirror .rm { grid-column: 2; grid-row: 1 / span 2; margin-bottom: -.75rem; }
+  html.demo-rokhara body .fh--mirror .fh-perks { grid-column: 1; grid-row: 2; }
+}
+@media (max-width: 639px) {
+  html.demo-rokhara body .fh--mirror .fh-perks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: .5rem; }
+  html.demo-rokhara body .fh--mirror .fh-perks li { flex-direction: column; gap: .45rem; text-align: center; }
+  html.demo-rokhara body .fh--mirror .fh-perks li > span:last-child { justify-items: center; }
+  html.demo-rokhara body .fh--mirror .fh-perks strong { font-size: .85rem; white-space: normal; }
+  html.demo-rokhara body .fh--mirror .fh-perks small { font-size: .72rem; white-space: normal; }
+}
+
+/* ---------- ۴) دسته‌ها: کادر رنگی با گل و شاخه‌ی خطی ---------- */
+.cats-panel { position: relative; isolation: isolate; }
+html.demo-rokhara .cats-panel { padding-block: clamp(1.75rem, 3.5vw, 2.75rem) 1.25rem; }
+html.demo-rokhara .cats-panel::before { content: ""; position: absolute; z-index: -2; inset-block: 0; inset-inline: var(--gutter, clamp(1rem, 3.5vw, 2.5rem)); border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(180deg, rgb(var(--c-surface)), rgb(var(--tone-1))); }
+html.demo-rokhara .cats-panel::after { content: ""; position: absolute; z-index: -1; inset-block: 1px; inset-inline: calc(var(--gutter, clamp(1rem, 3.5vw, 2.5rem)) + 1px); border-radius: calc(var(--panel) - 1px); background: rgb(var(--c-accent) / .2);
+  -webkit-mask: var(--art-rose) right -5rem top -6rem / 19rem no-repeat, var(--art-twig) left 1.75rem top -1rem / 7.5rem no-repeat, var(--art-drops) left 13rem top 2.2rem / 4rem no-repeat; mask: var(--art-rose) right -5rem top -6rem / 19rem no-repeat, var(--art-twig) left 1.75rem top -1rem / 7.5rem no-repeat, var(--art-drops) left 13rem top 2.2rem / 4rem no-repeat; }
+html.demo-rokhara .cats-panel .cat-bubbles { margin-inline: 1.25rem; }
+html.demo-rokhara .cats-panel .section-head { margin-bottom: .75rem; }
+@media (max-width: 767px) { html.demo-rokhara .cats-panel::after { -webkit-mask-size: 11rem, 4.5rem, 0; mask-size: 11rem, 4.5rem, 0; -webkit-mask-position: right -4rem top -4rem, left .5rem top -1rem, 0 0; mask-position: right -4rem top -4rem, left .5rem top -1rem, 0 0; } }
+
+/* ---------- ۵) کارت محصول: یک رنگ، با حاشیه و گل خطی ---------- */
+html.demo-rokhara body .p-card { --card: var(--card-bg); position: relative; isolation: isolate; border: 1px solid var(--card-line); border-radius: 26px; background: rgb(var(--card)); }
+html.demo-rokhara body .p-card::after { content: ""; position: absolute; z-index: -1; inset-block-end: -3.4rem; inset-inline-start: -3.4rem; width: 10.5rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; transition: transform 1.1s cubic-bezier(.22, 1, .36, 1), background-color .5s; }
+html.demo-rokhara body .p-card:is(:hover, :focus-within) { border-color: rgb(var(--c-accent) / .55); background: rgb(var(--card)); transform: translateY(-4px); box-shadow: 0 24px 40px -28px rgb(var(--c-deep) / .5) !important; }
+html.demo-rokhara body .p-card:is(:hover, :focus-within)::after { transform: rotate(45deg) scale(1.12); background: rgb(var(--c-accent) / .38); }
+html.demo-rokhara body .p-card .p-media { margin: .55rem .55rem 0; border-radius: 20px; }
+html.demo-rokhara body .p-card .p-media img { transition: transform 1s cubic-bezier(.22, 1, .36, 1), clip-path .8s cubic-bezier(.22, 1, .36, 1); }
+html.demo-rokhara body .p-card .p-body { gap: .4rem; padding: .85rem 1rem 1.15rem; }
+html.demo-rokhara body .p-card .p-cat { padding: .1rem .8rem; border-radius: 99px; background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); font-size: .75rem; line-height: 1.7; }
+html.demo-rokhara body .p-card .p-foot { width: 100%; margin-top: .35rem; padding-top: .7rem; border-top: 1px dashed rgb(var(--c-line)); }
+html.demo-rokhara body .p-card .rating .icon { color: rgb(var(--c-gold)); }
+html.demo-rokhara body .p-card .badge { border: 0; }
+html.demo-rokhara body .p-card .badge-new { background: rgb(var(--c-deep)); color: #fff; }
+html.demo-rokhara body .p-card .badge-soft { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+html.demo-rokhara body .p-card .p-foot :is(.p-add, .p-add-mini) { top: calc(125cqw - 4.35rem); inset-inline-end: 1.05rem; }
+html.demo-rokhara body .p-card .p-foot :is(.p-add, .p-add-mini):hover { background: rgb(var(--c-deep)); }
+html.demo-rokhara[data-theme="dark"] body .p-card .p-foot :is(.p-add, .p-add-mini):hover { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+@container (max-width: 230px) {
+  html.demo-rokhara body .p-card .p-media { margin: .4rem .4rem 0; }
+  html.demo-rokhara body .p-card .p-foot :is(.p-add, .p-add-mini) { top: calc(125cqw - 3.65rem); inset-inline-end: .75rem; }
+}
+/* دکمه‌های علاقه‌مندی و مقایسه: در هر سه حالت خوانا */
+html.demo-rokhara body .p-card .p-tool, html.demo-rokhara body .p-card .p-tool:not(:hover, [aria-pressed="true"]) { background: #fff; color: rgb(var(--c-deep)); box-shadow: 0 6px 14px -8px rgb(var(--c-deep) / .6); }
+html.demo-rokhara body .p-card .p-tool:is(:hover, [aria-pressed="true"]) { background: rgb(var(--c-primary)); color: #fff; }
+html.demo-rokhara body .p-card .p-tool:is(:hover, [aria-pressed="true"]) .icon { color: #fff; }
+html.demo-rokhara body .p-card .p-tool[aria-pressed="true"] .i-heart path { fill: #fff; stroke: #fff; }
+
+/* ---------- ۶) روتین چهار مرحله‌ای ---------- */
+.look-panel { position: relative; isolation: isolate; display: grid; gap: clamp(1.25rem, 3vw, 3rem); align-items: center; padding: clamp(1rem, 2.2vw, 1.75rem); border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(200deg, rgb(var(--tone-2)), rgb(var(--tone-3))); overflow: hidden; }
+.look-panel::before { content: ""; position: absolute; z-index: -1; inset-block-end: -7rem; inset-inline-start: 26%; width: 26rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .16); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+.look-photo { position: relative; min-width: 0; }
+.look-photo > img { display: block; width: 100%; aspect-ratio: 1 / 1.02; object-fit: cover; object-position: 50% 62%; border-radius: 24px; }
+/* شماره‌ها روی همان برش عکس می‌نشینند: ارتفاع برش ۸۱٫۶٪ عکس است و ۶۲٪ از بالای آن بریده می‌شود */
+.look-dot { position: absolute; right: var(--x); top: calc((var(--y) - 11.4%) / .816); display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 2px solid rgb(var(--c-primary)); border-radius: 50%; background: #fff; color: rgb(var(--c-deep)); font-weight: 900; transform: translate(50%, -50%); transition: background-color .3s, color .3s, transform .4s cubic-bezier(.34, 1.56, .64, 1); }
+.look-dot:is(:hover, .is-on) { background: rgb(var(--c-primary)); color: #fff; }
+.look-dot.is-on { transform: translate(50%, -50%) scale(1.18); box-shadow: 0 0 0 5px rgb(255 255 255 / .55); }
+.look-dot:focus-visible, .look-step-head:focus-visible { outline: 3px solid rgb(var(--c-focus)); outline-offset: 3px; }
+.look-zoom { position: absolute; inset-block-start: 1rem; inset-inline-start: 1rem; width: 30%; aspect-ratio: 3 / 4; border: 5px solid rgb(var(--c-gold)); border-radius: 50%; background: rgb(var(--tone-1)); overflow: hidden; }
+.look-zoom img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.12); transition: opacity .5s ease, transform .9s cubic-bezier(.22, 1, .36, 1); }
+.look-zoom img:first-child, .look-zoom.is-live img.is-on { opacity: 1; transform: none; }
+.look-zoom.is-live img:not(.is-on) { opacity: 0; }
+.look-body { min-width: 0; padding: clamp(.25rem, 1.2vw, 1rem); }
+.look-kick { display: inline-flex; align-items: center; gap: .45rem; margin-bottom: .6rem; color: rgb(var(--c-accent-ink)); font-size: .92rem; font-weight: 800; }
+.look-kick .icon { width: 1.15rem; height: 1.15rem; }
+.look-lead { margin-top: .9rem; color: rgb(var(--c-muted)); line-height: 1.9; }
+.look-steps { display: grid; gap: .55rem; margin: 1.1rem 0 0; padding: 0; list-style: none; }
+.look-step { border: 1px solid rgb(var(--c-line)); border-radius: 18px; background: rgb(var(--c-surface)); transition: border-color .35s, box-shadow .35s; }
+.look-step.is-open { border-color: rgb(var(--c-accent) / .6); box-shadow: 0 18px 30px -26px rgb(var(--c-deep) / .7); }
+.look-step-head { display: flex; align-items: center; gap: .8rem; width: 100%; min-height: 3.25rem; padding: .45rem .9rem .45rem .6rem; border-radius: 18px; font-size: 1.02rem; font-weight: 800; text-align: start; }
+[dir="ltr"] .look-step-head { padding: .45rem .9rem .45rem .6rem; }
+[dir="rtl"] .look-step-head { padding: .45rem .6rem .45rem .9rem; }
+.look-step-num { display: grid; place-items: center; flex: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); transition: background-color .3s, color .3s; }
+.look-step.is-open .look-step-num { background: rgb(var(--c-primary)); color: #fff; }
+.look-step-head .icon { width: 1rem; height: 1rem; margin-inline-start: auto; color: rgb(var(--c-accent-ink)); transition: transform .4s; }
+.look-step.is-open .look-step-head .icon { transform: rotate(180deg); }
+.look-step-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s cubic-bezier(.22, 1, .36, 1); }
+.look-step.is-open .look-step-body { grid-template-rows: 1fr; }
+.look-step-body > div { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility .45s; }
+.look-step.is-open .look-step-body > div { visibility: visible; }
+.look-step-body p { padding: .1rem 1rem .8rem; color: rgb(var(--c-muted)); font-size: .93rem; line-height: 1.9; }
+.look-buy { display: flex; align-items: center; gap: .8rem; margin: 0 .7rem .7rem; padding: .55rem; border-radius: 14px; background: rgb(var(--tone-3)); }
+.look-buy img { width: 3rem; height: 3.6rem; border-radius: 10px; object-fit: cover; }
+.look-buy > span { display: grid; flex: 1; gap: .1rem; min-width: 0; }
+.look-buy a { font-weight: 800; }
+.look-buy a:hover { color: rgb(var(--c-accent-ink)); }
+.look-buy strong { font-weight: 900; }
+.look-buy small, .look-foot small { font-size: .75rem; font-weight: 500; }
+html.demo-rokhara body .look-buy .look-add { flex: none; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgb(var(--c-primary)); color: #fff; }
+.look-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.5rem; margin-top: 1.25rem; }
+.look-foot p { display: grid; }
+.look-foot p > span { color: rgb(var(--c-muted)); font-size: .85rem; }
+.look-foot p > strong { font-size: 1.45rem; font-weight: 900; }
+@media (min-width: 900px) { .look-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); } .look-photo, .look-photo > img { height: 100%; min-height: 36rem; aspect-ratio: auto; } }
+@media (max-width: 479px) { .look-foot .btn { width: 100%; } }
+
+/* ---------- ۷) بنر سرم، نوع پوست، روتین‌یاب کوچک ---------- */
+html.demo-rokhara body .knit-banner { position: relative; isolation: isolate; gap: clamp(1.25rem, 3vw, 2.5rem); margin: 0; border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(120deg, rgb(var(--tone-2)), rgb(var(--tone-1))); overflow: hidden; }
+html.demo-rokhara body .knit-banner::before { content: ""; position: absolute; z-index: -1; inset-block-start: 1rem; inset-inline-start: 24%; width: 11rem; height: 9.500rem; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art-drops) center / contain no-repeat; mask: var(--art-drops) center / contain no-repeat; }
+html.demo-rokhara .knit-title { color: rgb(var(--c-ink)); }
+html.demo-rokhara .knit-title span { color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara .knit-note { color: rgb(var(--c-ink) / .78); }
+html.demo-rokhara .knit-meta { color: rgb(var(--c-ink) / .78); }
+html.demo-rokhara .knit-tiles li:nth-child(even) { transform: none; }
+html.demo-rokhara body .knit-tiles a { display: grid; gap: .15rem; height: 100%; padding: .5rem .5rem .8rem; border: 1px solid rgb(var(--c-line)); border-radius: 20px; background: rgb(var(--c-surface)); aspect-ratio: auto; box-shadow: none; text-align: center; align-content: start; transition: transform var(--slow), border-color .35s; }
+html.demo-rokhara body .knit-tiles a:hover { border-color: rgb(var(--c-accent) / .6); transform: translateY(-4px); }
+.knit-pic { display: block; border-radius: 14px; overflow: hidden; aspect-ratio: 4 / 5; margin-bottom: .45rem; }
+.knit-tiles strong { display: -webkit-box; padding-inline: .2rem; font-size: .86rem; font-weight: 800; line-height: 1.7; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; min-height: 3.4em; }
+.knit-tiles em { font-style: normal; font-weight: 900; font-size: .95rem; }
+.knit-tiles em small { font-size: .72rem; font-weight: 500; }
+@media (min-width: 900px) { html.demo-rokhara body .knit-banner { grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); padding: clamp(1.25rem, 2.4vw, 2rem) !important; padding-inline-start: clamp(1.5rem, 3vw, 2.5rem) !important; } }
+@media (max-width: 639px) { html.demo-rokhara .knit-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+html.demo-rokhara .style-row > li { margin: 0; transform: none; }
+html.demo-rokhara .style-row { gap: 1rem; }
+html.demo-rokhara body .style-card, html.demo-rokhara body li:nth-child(even) > .style-card { height: 100%; padding: .55rem .55rem 0; border: 1px solid rgb(var(--c-line)); border-radius: 11rem 11rem 26px 26px; background: rgb(var(--card-bg)); overflow: hidden; }
+html.demo-rokhara body .style-card img { border-radius: 10.5rem 10.5rem 20px 20px; aspect-ratio: 1 / 1.12; transition: none; }
+html.demo-rokhara body .style-card:hover { border-color: rgb(var(--c-accent) / .6); transform: translateY(-4px); }
+html.demo-rokhara body .style-card .style-label { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 .5rem; padding: .85rem .6rem 1rem; background: none; color: rgb(var(--c-ink)); text-align: start; font-size: 1rem; }
+.style-label strong { font-weight: 900; font-size: 1.05rem; }
+.style-label small { grid-row: 2; color: rgb(var(--c-muted)); font-size: .82rem; font-weight: 500; }
+html.demo-rokhara .style-label .icon { grid-column: 2; grid-row: 1 / span 2; width: 2.35rem; height: 2.35rem; padding: .6rem; border-radius: 50%; background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); transition: background-color .35s, color .35s; }
+html.demo-rokhara .style-card:hover .style-label .icon { background: rgb(var(--c-primary)); color: #fff; }
+@media (max-width: 639px) { html.demo-rokhara .style-label .icon { display: none; } }
+
+html.demo-rokhara .rq { border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); align-items: center; }
+html.demo-rokhara .rq::before { content: ""; position: absolute; z-index: -1; inset-block-start: -7rem; inset-inline-start: 32%; width: 22rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .16); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara .rq[data-time="pm"] { border-color: transparent; }
+
+/* ---------- ۸) مجله ---------- */
+html.demo-rokhara .journal-panel { position: relative; isolation: isolate; padding-block: clamp(1.5rem, 2.6vw, 2.25rem); }
+html.demo-rokhara .journal-panel::before { content: ""; position: absolute; z-index: -1; inset-block: 0; inset-inline: var(--gutter, clamp(1rem, 3.5vw, 2.5rem)); border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(180deg, rgb(var(--tone-1)), rgb(var(--tone-3))); }
+html.demo-rokhara .journal-panel > * { margin-inline: clamp(1rem, 2.4vw, 2rem); }
+html.demo-rokhara body .post-card { --post-bg: var(--c-surface); padding: .6rem .6rem 1.2rem; border: 1px solid rgb(var(--c-line)); border-radius: 26px; background: rgb(var(--c-surface)); overflow: hidden; }
+html.demo-rokhara body .post-card:hover { border-color: rgb(var(--c-accent) / .55); transform: translateY(-4px); box-shadow: 0 24px 40px -30px rgb(var(--c-deep) / .5); }
+html.demo-rokhara body .post-card .post-media { border-radius: 20px; }
+html.demo-rokhara body .post-card :is(.post-meta, .post-title, .post-excerpt) { padding-inline: .6rem; }
+html.demo-rokhara body .post-card .post-meta > span:first-child { top: 1.25rem; inset-inline-start: 1.25rem; padding: .2rem .9rem; border-radius: 99px; background: rgb(var(--c-surface)); font-size: .8rem; }
+html.demo-rokhara body .post-card .post-title { font-size: 1.12rem; }
+
+/* ---------- ۹) فوتر ---------- */
+html.demo-rokhara .site-footer { position: relative; isolation: isolate; overflow: hidden; }
+html.demo-rokhara .site-footer::before { content: ""; position: absolute; z-index: -1; inset-block-start: -8rem; inset-inline-end: -8rem; width: 30rem; aspect-ratio: 1; background: rgb(var(--c-soft) / .07); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara .site-footer .feature-icon { border: 1px solid rgb(var(--c-gold) / .55); background: none; color: rgb(var(--c-gold)); }
+html.demo-rokhara .site-footer .footer-contact .icon { color: rgb(var(--c-gold)); }
+html.demo-rokhara .site-footer :is(.footer-links, .footer-contact) a:hover { color: rgb(var(--c-soft)); }
+html.demo-rokhara .site-footer .news-form button { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+html.demo-rokhara .site-footer .news-form button:hover { background: #fff; }
+
+/* ---------- ۱۰) صفحه‌های داخلی ---------- */
+/* فروشگاه */
+html.demo-rokhara body .sh-hero { position: relative; isolation: isolate; overflow: hidden; margin-block: 1.25rem 1.5rem; border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(120deg, rgb(var(--tone-2)), rgb(var(--tone-1))); }
+html.demo-rokhara body .sh-hero::before { content: ""; position: absolute; z-index: -1; inset-block-start: -7rem; inset-inline-start: 34%; width: 20rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara .sh-sub { color: rgb(var(--c-ink) / .78); }
+html.demo-rokhara .sh-sub strong { color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara body .sh-cats { padding-block: .3rem; }
+html.demo-rokhara body .sh-cats a { color: rgb(var(--c-ink)); }
+html.demo-rokhara body :is(.sh-cats img, .sh-sale) { width: 4.6rem; height: 5.4rem; border: 3px solid rgb(var(--c-gold)); border-radius: 50%; box-shadow: none; transition: transform var(--slow); }
+html.demo-rokhara body .sh-sale { background: rgb(var(--c-primary)); color: #fff; }
+html.demo-rokhara .sh-cats .is-sale span:last-child { color: rgb(var(--c-accent-ink)); }
+.rp { position: relative; isolation: isolate; display: grid; justify-items: start; gap: .35rem; margin-top: 1rem; padding: 1.35rem; border-radius: 24px; background: linear-gradient(160deg, rgb(var(--c-deep-2)), rgb(var(--c-deep))); color: #fff; overflow: hidden; }
+.rp::before { content: ""; position: absolute; z-index: -1; inset-block-start: -5rem; inset-inline-end: -5rem; width: 15rem; aspect-ratio: 1; background: rgb(var(--c-soft) / .16); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+.rp-art { width: 7rem; }
+.rp-art svg { display: block; width: 100%; }
+.rp-a { fill: rgb(var(--c-soft)); } .rp-b { fill: rgb(var(--c-gold)); } .rp-c { fill: none; stroke: rgb(var(--c-deep)); stroke-width: 3; stroke-linecap: round; }
+.rp strong { font-size: 1.12rem; font-weight: 900; }
+.rp-text { font-size: .86rem; line-height: 1.8; color: rgb(var(--c-deep-ink)); }
+.rp-go { display: inline-flex; align-items: center; gap: .45rem; margin-top: .6rem; padding: .6rem 1.1rem; border-radius: 99px; background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); font-size: .88rem; font-weight: 800; transition: background-color .35s; }
+.rp:hover .rp-go { background: #fff; }
+.rp .icon { width: 1rem; height: 1rem; }
+.rp:focus-visible { outline: 3px solid rgb(var(--c-focus)); outline-offset: 3px; }
+@media (max-width: 1023px) { .shop-filters .rp { display: none; } }
+
+/* صفحه‌ی محصول: دو کارت هم‌قد */
+@media (min-width: 1024px) { html.demo-rokhara body .pd-grid { align-items: stretch; gap: 1.25rem; } }
+html.demo-rokhara body .pd-gallery { position: relative; isolation: isolate; display: flex; flex-direction: column; gap: 1rem; padding: 1.1rem; border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(180deg, rgb(var(--tone-1)), rgb(var(--tone-3))); overflow: hidden; }
+html.demo-rokhara body .pd-gallery::after { content: ""; position: absolute; z-index: -1; inset-block-end: -6rem; inset-inline-end: -6rem; width: 20rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .pd-gallery-main { flex: 1; min-height: 0; border: 0; border-radius: 24px !important; overflow: hidden; }
+html.demo-rokhara body .pd-gallery-main img { width: 100%; height: 100%; object-fit: cover; }
+html.demo-rokhara body .pd-thumbs { margin: 0; }
+html.demo-rokhara body .pd-info { display: flex; flex-direction: column; justify-content: space-between; border-color: rgb(var(--c-line)); }
+html.demo-rokhara body .pd-price { padding: 1rem 1.15rem; border: 1px solid rgb(var(--c-line)); border-radius: 18px; background: rgb(var(--tone-3)); }
+html.demo-rokhara body .pd-buy { border: 1px solid rgb(var(--c-line)); background: rgb(var(--tone-3)); }
+html.demo-rokhara body .pd-buy .qty, html.demo-rokhara body .pd-buy .p-tool:not(:hover, [aria-pressed="true"]) { background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); }
+html.demo-rokhara body .pd-buy .p-tool:is(:hover, [aria-pressed="true"]) { background: rgb(var(--c-primary)); color: #fff; }
+html.demo-rokhara body .pd-buy .p-tool:is(:hover, [aria-pressed="true"]) .icon { color: #fff; }
+html.demo-rokhara body .pd-meta li, html.demo-rokhara body .pd-meta li:nth-child(n) { border: 1px solid rgb(var(--c-line)); background: none; color: rgb(var(--c-muted)); }
+html.demo-rokhara body .pd-meta-ic { background: rgb(var(--tone-1)); }
+html.demo-rokhara body .pd-meta .icon { color: rgb(var(--c-accent-ink)); }
+.pd-with { margin-top: 1.25rem; }
+.pd-with-title { display: flex; align-items: center; gap: .45rem; padding-top: 1.1rem; border-top: 1px dashed rgb(var(--c-line)); font-weight: 800; }
+.pd-with-title .icon { width: 1.1rem; height: 1.1rem; color: rgb(var(--c-accent-ink)); }
+.pd-with ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin-top: .85rem; }
+.pd-with a { display: grid; gap: .3rem; }
+.pd-with img { width: 100%; aspect-ratio: 1; border-radius: 16px; object-fit: cover; }
+.pd-with strong { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: .84rem; font-weight: 700; line-height: 1.7; }
+.pd-with a:hover strong { color: rgb(var(--c-accent-ink)); }
+.pd-with em { font-size: .88rem; font-style: normal; font-weight: 900; }
+.pd-with small { font-size: .7rem; font-weight: 500; }
+html.demo-rokhara body .pd-tabs-wrap { position: relative; isolation: isolate; margin-top: 1.25rem; border-color: rgb(var(--c-line)); overflow: hidden; }
+html.demo-rokhara body .pd-tabs { border: 1px solid rgb(var(--c-line)); background: rgb(var(--tone-3)); }
+html.demo-rokhara body .pd-tabs .tab[aria-selected="true"] { background: rgb(var(--c-primary)); color: #fff; box-shadow: none; }
+html.demo-rokhara .pd-desc-title { font-size: 1.35rem; font-weight: 900; }
+html.demo-rokhara body .pd-highlights li { position: relative; padding: .95rem 1rem; border: 1px solid rgb(var(--c-line)); border-radius: 18px; background: rgb(var(--tone-3)); }
+html.demo-rokhara body .pd-highlights strong { font-size: .98rem; font-weight: 900; }
+html.demo-rokhara body .pd-care { position: relative; isolation: isolate; overflow: hidden; padding: 1.4rem; border-radius: 24px; background: linear-gradient(160deg, rgb(var(--c-deep-2)), rgb(var(--c-deep))); color: #fff; }
+html.demo-rokhara body .pd-care::before { content: ""; position: absolute; z-index: -1; inset-block-end: .75rem; inset-inline-end: .75rem; width: 5.5rem; height: 4.8rem; background: rgb(var(--c-soft) / .3); -webkit-mask: var(--art-drops) center / contain no-repeat; mask: var(--art-drops) center / contain no-repeat; }
+html.demo-rokhara body .pd-care :is(.pd-care-title, .pd-care-title .icon) { color: #fff; }
+html.demo-rokhara body .pd-care :is(ul, .sv-ing) { color: rgb(var(--c-deep-ink)); }
+html.demo-rokhara body .pd-care li span { background: rgb(255 255 255 / .14); color: rgb(var(--c-gold)); }
+html.demo-rokhara body .pd-care-link { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+html.demo-rokhara body .pd-care-link .icon { color: inherit; }
+
+/* مجله: همه‌ی مقاله‌ها در یک کادر، هر مقاله یک کارت */
+.blog-board { margin-top: 1.25rem; padding: clamp(1rem, 2.4vw, 2rem); border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(180deg, rgb(var(--tone-1)), rgb(var(--tone-3))); }
+html.demo-rokhara .blog-board .blog-head { margin-block: 0 1.5rem; }
+html.demo-rokhara body .blog-board .post-grid { gap: 1rem; }
+html.demo-rokhara body .blog-cats button { background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); transition: background-color .3s, color .3s; }
+html.demo-rokhara body .blog-cats button:is(.is-active, :hover) { border-color: rgb(var(--c-primary)); background: rgb(var(--c-primary)); color: #fff; }
+html.demo-rokhara body .post-feature { border-color: rgb(var(--c-line)); background: rgb(var(--c-surface)); }
+html.demo-rokhara body .blog-page .blog-news { position: relative; isolation: isolate; overflow: hidden; margin-top: 1.5rem; background: linear-gradient(115deg, rgb(var(--c-topbar)), rgb(var(--c-primary))); color: #fff; }
+html.demo-rokhara body .blog-news::before { content: ""; position: absolute; z-index: -1; inset-block-start: -9rem; inset-inline-start: 30%; width: 19rem; aspect-ratio: 1; background: rgb(var(--c-soft) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .blog-news h2 .icon { color: rgb(var(--c-gold)); }
+html.demo-rokhara body .blog-news p { opacity: 1; color: rgb(var(--c-deep-ink)); }
+html.demo-rokhara body .blog-news .news-form { border-color: transparent; background: rgb(255 255 255 / .16); }
+html.demo-rokhara body .blog-news .news-form input { color: #fff; }
+html.demo-rokhara body .blog-news .news-form input::placeholder { color: rgb(var(--c-deep-ink)); }
+html.demo-rokhara body .blog-news .news-form button { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+
+/* مقاله */
+html.demo-rokhara body .post-layout { gap: 1.25rem; padding-top: 1.25rem; align-items: stretch; }
+@media (min-width: 1024px) { html.demo-rokhara body .post-layout { grid-template-columns: minmax(0, 1fr) 20.5rem; } }
+html.demo-rokhara body .post-main { display: flex; flex-direction: column; gap: 1.25rem; max-width: none; }
+html.demo-rokhara body :is(.post-top, .post-paper) { border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: rgb(var(--c-surface)); box-shadow: none; }
+.post-top { position: relative; isolation: isolate; padding: clamp(.9rem, 1.6vw, 1.25rem); overflow: hidden; }
+.post-top::before { content: ""; position: absolute; z-index: -1; inset-block-start: -6rem; inset-inline-end: -5rem; width: 19rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .post-top .article-head { padding: clamp(.75rem, 1.8vw, 1.5rem) clamp(.5rem, 1.6vw, 1.25rem) 1.5rem; margin: 0; }
+.post-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .9rem; }
+.post-chips > span { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .85rem; border-radius: 99px; background: rgb(var(--tone-1)); font-size: .82rem; font-weight: 700; }
+.post-chips > span:first-child { background: rgb(var(--c-primary)); color: #fff; }
+.post-chips .icon { width: .95rem; height: .95rem; color: rgb(var(--c-accent-ink)); }
+.post-lead { margin-top: .75rem; color: rgb(var(--c-muted)); font-size: 1.05rem; line-height: 1.95; }
+html.demo-rokhara body .post-top .article-cover { margin: 0; }
+html.demo-rokhara body .post-top .article-cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; }
+html.demo-rokhara body .post-paper { flex: 1; padding: clamp(1.25rem, 2.6vw, 2.25rem); }
+html.demo-rokhara body .post-paper .article-body { padding: 0; margin: 0; }
+html.demo-rokhara body .post-paper .article-photo img { aspect-ratio: 16 / 9; object-position: 50% 30%; }
+html.demo-rokhara body .post-aside { position: static; display: flex; flex-direction: column; gap: 1.25rem; }
+html.demo-rokhara body .aside-box { border-radius: 24px; background: rgb(var(--c-surface)); }
+html.demo-rokhara body .aside-tags a { background: rgb(var(--tone-1)); }
+html.demo-rokhara body .post-aside .rp { flex: 1; align-content: center; margin: 0; }
+@media (min-width: 1024px) { html.demo-rokhara body .post-aside .rp { min-height: 18rem; } html.demo-rokhara body .post-aside .rp-art { width: 10rem; margin-bottom: .75rem; } }
+/* نظرها: فهرست یک طرف، فرم طرف دیگر */
+html.demo-rokhara body .comments-block { position: relative; isolation: isolate; max-width: none; margin: 1.25rem 0 var(--sp-section); padding: clamp(1.1rem, 2.4vw, 2rem); border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(160deg, rgb(var(--tone-1)), rgb(var(--tone-3))); overflow: hidden; }
+html.demo-rokhara body .comments-block::before { content: ""; position: absolute; z-index: -1; inset-block-start: -6rem; inset-inline: auto 22%; width: 17rem; height: auto; aspect-ratio: 1; border-radius: 0; background: rgb(var(--c-accent) / .18); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+.cm-cols { display: grid; gap: 1rem; }
+@media (min-width: 1024px) { .cm-cols { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); } }
+html.demo-rokhara body .cm-count { border: 1px solid rgb(var(--c-line)); background: rgb(var(--c-surface)); }
+html.demo-rokhara body :is(.cm-card, .cm-form) { margin: 0; border: 1px solid rgb(var(--c-line)); border-radius: 22px; background: rgb(var(--c-surface)); box-shadow: none; }
+html.demo-rokhara body .cm-badge { background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara body :is(.comment-avatar, .pd-review-avatar, .b-avatar)[class*="av-tone"] { background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara body .post-mini { border-color: rgb(var(--c-line)); border-radius: 22px; background: rgb(var(--c-surface)); transition: transform var(--slow), border-color .35s; }
+html.demo-rokhara body .post-mini:hover { border-color: rgb(var(--c-accent) / .55); transform: translateY(-4px); }
+html.demo-rokhara body .post-mini-cat { background: rgb(var(--c-surface)); color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara body .related-posts { border: 0; }
+@media (min-width: 1024px) { html.demo-rokhara body .related-posts .post-mini-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* تماس: میز پاسخ‌گویی، نامه با تمبر، و نقشه‌ی تمام‌عرض */
+.ctx { display: grid; gap: 1.25rem; padding-top: 1.25rem; }
+.ctx-desk { position: relative; isolation: isolate; display: flex; flex-direction: column; padding: clamp(1.5rem, 3vw, 2.5rem); border-radius: var(--panel); background: radial-gradient(90% 70% at 80% 100%, rgb(var(--c-primary) / .75), transparent), rgb(var(--c-deep)); color: #fff; overflow: hidden; }
+.ctx-desk::before { content: ""; position: absolute; z-index: -1; inset-block-end: -9rem; inset-inline-end: -9rem; width: 28rem; aspect-ratio: 1; background: rgb(var(--c-soft) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .ctx-title { font-size: clamp(1.8rem, 1.2rem + 1.9vw, 2.7rem); font-weight: 900; line-height: 1.45; color: #fff; text-wrap: balance; }
+.ctx-lead { margin-top: .75rem; max-width: 26rem; line-height: 2; color: rgb(var(--c-deep-ink)); }
+.ctx small { font-size: .82rem; color: rgb(var(--c-deep-ink)); }
+.ctx-phone { display: flex; align-items: center; gap: 1rem; margin-top: 1.75rem; padding: .7rem; border: 1px solid rgb(255 255 255 / .22); border-radius: 99px; transition: background-color .35s; }
+.ctx-phone:hover { background: rgb(255 255 255 / .1); }
+.ctx-phone:focus-visible, .ctx-social a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.ctx-phone > span:last-child { display: grid; }
+.ctx-phone b { font-size: 1.45rem; font-weight: 900; line-height: 1.4; }
+.ctx-ic { display: grid; place-items: center; flex: none; width: 3.4rem; height: 3.4rem; border-radius: 50%; background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+.ctx-ic .icon { width: 1.4rem; height: 1.4rem; }
+.ctx-lines { display: grid; gap: 1.1rem; margin-block: 1.75rem; }
+.ctx-lines li { display: flex; align-items: center; gap: .9rem; }
+.ctx-lines li > .icon { width: 1.5rem; height: 1.5rem; color: rgb(var(--c-gold)); }
+.ctx-lines span { display: grid; }
+.ctx-lines :is(a, strong) { font-weight: 700; }
+.ctx-lines a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.ctx-social { display: flex; gap: .6rem; margin-top: auto; }
+.ctx-social a { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border: 1px solid rgb(255 255 255 / .3); border-radius: 50%; transition: background-color .35s, color .35s; }
+.ctx-social a:hover { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+.ctx-social .icon { width: 1.25rem; height: 1.25rem; }
+html.demo-rokhara body .ctx-letter { position: relative; padding: clamp(1.25rem, 2.6vw, 2.25rem); border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: rgb(var(--c-surface)); overflow: hidden; }
+/* نوار راه‌راه لبه‌ی پاکت نامه */
+.ctx-letter::before { content: ""; position: absolute; inset-block-start: 0; inset-inline: 0; height: 10px; background: repeating-linear-gradient(115deg, rgb(var(--c-primary)) 0 22px, transparent 22px 34px, rgb(var(--c-gold)) 34px 56px, transparent 56px 68px); }
+.ctx-letter-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding-top: .5rem; }
+.ctx-letter-head h2 { font-size: 1.6rem; font-weight: 900; }
+.ctx-letter-head p { margin-top: .3rem; color: rgb(var(--c-muted)); }
+.ctx-stamp { flex: none; display: grid; place-items: center; width: 4.6rem; height: 5.4rem; border: 6px dotted rgb(var(--c-surface)); outline: 0; background: rgb(var(--c-soft)); background-clip: border-box; transform: rotate(4deg); }
+.ctx-stamp svg { width: 2.6rem; height: 3rem; color: rgb(var(--c-primary)); }
+.ctx-topics { min-width: 0; margin: 1.25rem 0; padding: 0; border: 0; }
+.ctx-topics legend { margin-bottom: .6rem; font-size: .92rem; font-weight: 800; }
+.ctx-topics > div { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
+.ctx-topics label { position: relative; cursor: pointer; }
+.ctx-topics input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.ctx-topics span { display: grid; justify-items: center; gap: .4rem; padding: .85rem .4rem; border: 1.5px solid rgb(var(--c-line)); border-radius: 18px; font-size: .86rem; font-weight: 700; text-align: center; transition: border-color .3s, background-color .3s, color .3s; }
+.ctx-topics .icon { width: 1.5rem; height: 1.5rem; color: rgb(var(--c-accent-ink)); }
+.ctx-topics label:hover span { border-color: rgb(var(--c-accent) / .6); }
+.ctx-topics input:checked + span { border-color: rgb(var(--c-primary)); background: rgb(var(--c-primary)); color: #fff; }
+.ctx-topics input:checked + span .icon { color: #fff; }
+.ctx-topics input:focus-visible + span { outline: 3px solid rgb(var(--c-focus)); outline-offset: 3px; }
+.ctx-letter > .btn { margin-top: 1.25rem; }
+.ctx-map { position: relative; margin-top: 1.25rem; min-height: 21rem; border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); overflow: hidden; background: rgb(var(--tone-3)); }
+.ctx-map-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.m-block { fill: rgb(var(--tone-2)); } .m-park { fill: rgb(var(--c-gold) / .26); }
+.m-road { fill: none; stroke: rgb(var(--c-surface)); stroke-width: 20; } .m-line { fill: none; stroke: rgb(var(--c-line)); stroke-width: 1.500; stroke-dasharray: 9 9; }
+.ctx-pin { position: absolute; top: 33%; left: 36%; display: grid; place-items: center; width: 4.2rem; height: 4.2rem; border-radius: 50% 50% 50% 6px; background: rgb(var(--c-primary)); transform: translate(-50%, -100%) rotate(-45deg); box-shadow: 0 0 0 6px rgb(var(--c-surface) / .85); }
+.ctx-pin svg { width: 2.5rem; height: 2.9rem; color: rgb(var(--c-deep)); transform: rotate(45deg); }
+.ctx-place { position: absolute; inset-block: 1.25rem; inset-inline-start: 1.25rem; display: grid; align-content: center; justify-items: start; gap: .6rem; width: min(23rem, calc(100% - 2.5rem)); padding: 1.5rem; border-radius: 24px; background: rgb(var(--c-surface)); }
+.ctx-place h2 { font-size: 1.35rem; font-weight: 900; }
+.ctx-place p { display: flex; align-items: flex-start; gap: .55rem; line-height: 1.9; color: rgb(var(--c-muted)); }
+.ctx-place p .icon { flex: none; width: 1.2rem; height: 1.2rem; margin-top: .35rem; color: rgb(var(--c-accent-ink)); }
+.ctx-place .btn { margin-top: .5rem; }
+.ctx-quick { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.ctx-quick a { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 1rem; height: 100%; padding: 1.1rem 1.25rem; border: 1px solid rgb(var(--c-line)); border-radius: 24px; background: rgb(var(--tone-1)); transition: border-color .35s, transform var(--slow); }
+.ctx-quick a:hover { border-color: rgb(var(--c-accent)); transform: translateY(-3px); }
+.ctx-quick a > span { grid-row: 1 / span 2; display: grid; place-items: center; width: 3.1rem; height: 3.6rem; border: 2px solid rgb(var(--c-gold)); border-radius: 50%; background: rgb(var(--c-surface)); color: rgb(var(--c-accent-ink)); }
+.ctx-quick .icon { width: 1.35rem; height: 1.35rem; }
+.ctx-quick strong { font-weight: 900; }
+.ctx-quick small { color: rgb(var(--c-muted)); font-size: .85rem; }
+@media (min-width: 700px) { .ctx-quick { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .ctx { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); } }
+@media (max-width: 599px) {
+  .ctx-topics > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ctx-map { display: grid; }
+  .ctx-map-art { inset-block-end: auto; height: 14rem; }
+  .ctx-pin { top: 8.5rem; left: 50%; }
+  .ctx-place { position: static; width: auto; margin: 14rem .75rem .75rem; }
+  .ctx-stamp { width: 3.8rem; height: 4.5rem; }
+}
+
+/* روتین‌یاب: هر گزینه یک تصویر برداری */
+.rt-hero { position: relative; isolation: isolate; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-block: 1.25rem; padding: clamp(1.5rem, 3vw, 2.5rem); border-radius: var(--panel); background: linear-gradient(100deg, rgb(var(--c-deep)), rgb(var(--c-deep-2))); color: #fff; overflow: hidden; }
+.rt-hero::before, .rt-hero::after { content: ""; position: absolute; z-index: -1; inset-block-start: -8rem; inset-inline-start: 36%; width: 24rem; aspect-ratio: 1; background: rgb(var(--c-soft) / .16); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+.rt-hero::after { inset-block-start: -1.500rem; inset-inline-start: auto; inset-inline-end: 1.5rem; width: 7rem; aspect-ratio: 130 / 245; -webkit-mask-image: var(--art-twig); mask-image: var(--art-twig); }
+html.demo-rokhara body .rt-hero h1 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.9rem); font-weight: 900; line-height: 1.35; color: #fff; }
+.rt-hero p { margin-top: .4rem; color: rgb(var(--c-deep-ink)); line-height: 1.9; }
+.rt-hero ol { display: flex; flex-wrap: wrap; gap: .5rem; }
+.rt-hero li { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1.1rem; border: 1px solid rgb(255 255 255 / .28); border-radius: 99px; background: rgb(var(--c-deep) / .6); font-size: .9rem; font-weight: 700; }
+.rt-hero li .icon { width: 1.1rem; height: 1.1rem; color: rgb(var(--c-gold)); }
+html.demo-rokhara body .rt-finder { gap: 1.25rem; padding-bottom: var(--sp-section); }
+@media (min-width: 1024px) { html.demo-rokhara body .rt-finder { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: stretch; } }
+html.demo-rokhara body .rt-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; padding: 0; border: 0; background: none; border-radius: 0; }
+html.demo-rokhara body .rt-q { padding: 1.25rem; border: 1px solid rgb(var(--c-line)); border-radius: 28px; background: rgb(var(--c-surface)); }
+html.demo-rokhara body .rt-q:first-child { grid-column: 1 / -1; background: linear-gradient(160deg, rgb(var(--tone-1)), rgb(var(--tone-3))); }
+html.demo-rokhara body .rt-q legend { float: inline-start; width: 100%; margin: 0 0 1rem; font-size: 1.08rem; font-weight: 900; }
+html.demo-rokhara body .rt-opts { clear: both; display: grid; gap: .75rem; }
+.rt-opts--4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+.rt-opts--2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+html.demo-rokhara body .rt-opt { justify-items: center; align-content: start; gap: .2rem; height: 100%; padding: .9rem .6rem 1rem; border: 2px solid rgb(var(--c-line)); border-radius: 22px; background: rgb(var(--c-surface)); text-align: center; }
+html.demo-rokhara body .rt-q:not(:first-child) .rt-opt { background: rgb(var(--tone-3)); }
+.rt-opt svg { width: min(100%, 7.5rem); margin-bottom: .4rem; transition: transform var(--slow); }
+label:hover > .rt-opt svg { transform: translateY(-4px); }
+.rt-opt strong { font-size: 1.05rem; font-weight: 900; }
+html.demo-rokhara body .rt-opt small { font-size: .8rem; line-height: 1.7; }
+html.demo-rokhara body .rt-opts input:checked + .rt-opt { border-color: rgb(var(--c-primary)); background: rgb(var(--tone-2)); }
+.rt-opts input:checked + .rt-opt::after { content: ""; position: absolute; inset-block-start: .6rem; inset-inline-start: .6rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: rgb(var(--c-primary)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.500 4 4 8-9'/%3E%3C/svg%3E") center / 70% no-repeat; }
+.f-skin { fill: rgb(var(--c-soft)); } .f-hair { fill: rgb(var(--c-primary)); } .f-line { fill: none; stroke: rgb(var(--c-deep)); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.f-mark { fill: none; stroke: rgb(var(--c-accent)); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; } .f-drop { fill: rgb(var(--c-gold)); stroke: rgb(var(--c-surface)); stroke-width: 1.500; } .f-zone { fill: rgb(var(--c-accent) / .5); } .f-spot { fill: rgb(var(--c-deep)); }
+.s-sky { fill: rgb(var(--c-soft)); } .s-sun { fill: rgb(var(--c-gold)); } .s-ray { fill: none; stroke: rgb(var(--c-primary)); stroke-width: 3; stroke-linecap: round; } .s-hill { fill: rgb(var(--c-accent)); } .s-night { fill: rgb(var(--c-deep-2)); } .s-moon { fill: rgb(var(--c-soft)); } .s-star { fill: rgb(var(--c-gold)); }
+.rt-send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.rt-send .btn { min-height: 3.25rem; padding-inline: 2rem; }
+.rt-send .sv-note { flex: 1 1 16rem; }
+html.demo-rokhara body .rt-result { position: relative; isolation: isolate; display: flex; flex-direction: column; padding: 1.5rem; border-radius: var(--panel); background: linear-gradient(170deg, rgb(var(--tone-2)), rgb(var(--tone-3))); overflow: hidden; }
+.rt-result::before { content: ""; position: absolute; z-index: -1; inset-block-start: -6rem; inset-inline-end: -6rem; width: 19rem; aspect-ratio: 1; background: rgb(var(--c-accent) / .22); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .rt-result .sv-list { flex: 1; align-content: start; }
+html.demo-rokhara body .rt-result .look-item { padding: .7rem; border: 1px solid rgb(var(--c-line)); border-radius: 20px; background: rgb(var(--c-surface)); }
+@media (max-width: 767px) { html.demo-rokhara body .rt-form { grid-template-columns: minmax(0, 1fr); } .rt-opts--4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } .rt-send .btn { width: 100%; } }
+
+/* صفحه‌های خالی (سبد، مقایسه، علاقه‌مندی‌ها) */
+html.demo-rokhara body .cart-page-empty { border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: linear-gradient(120deg, rgb(var(--tone-1)), rgb(var(--tone-3))); }
+html.demo-rokhara body .cart-page-empty .cart-empty-art { background: rgb(var(--c-surface)); stroke: rgb(var(--c-accent-ink)); }
+html.demo-rokhara body .empty-perks li, html.demo-rokhara body .empty-perks li:nth-child(n) { border: 1px solid rgb(var(--c-line)); background: rgb(var(--c-surface)); }
+html.demo-rokhara body .empty-perks li > span { background: rgb(var(--tone-1)); color: rgb(var(--c-accent-ink)); }
+html.demo-rokhara body .empty-chips a { border: 1px solid rgb(var(--c-line)); background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); }
+html.demo-rokhara body .empty-chips a:hover { border-color: rgb(var(--c-primary)); background: rgb(var(--c-primary)); color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  html.demo-rokhara body :is(.p-card, .post-card, .post-mini, .style-card, .knit-tiles a, .p-card *, .look-step-body, .look-zoom img, .look-dot, .rt-opt svg, .ctx-quick a) { transition: none; }
+}
+
+/* ---------- ۱۱) طرح ۲ و ۳ صفحه‌ی اصلی و حساب کاربری ---------- */
+html.demo-rokhara body .av-tone-1, html.demo-rokhara body .av-tone-3 { background: rgb(var(--c-soft)) !important; color: rgb(var(--c-deep)) !important; }
+html.demo-rokhara body .av-tone-2, html.demo-rokhara body .av-tone-4 { background: rgb(var(--c-accent)) !important; color: #fff !important; }
+html.demo-rokhara body .b-blob { opacity: 1; background: linear-gradient(150deg, rgb(var(--c-soft) / .9), rgb(var(--c-accent) / .35)); }
+html.demo-rokhara[data-theme="dark"] body .b-blob { background: linear-gradient(150deg, rgb(var(--c-deep)), rgb(var(--c-accent) / .3)); }
+html.demo-rokhara body .account-hero { background: linear-gradient(120deg, rgb(var(--tone-5)), rgb(var(--tone-2))); isolation: isolate; }
+html.demo-rokhara body .account-hero::after { z-index: -1; inset-inline: 34% auto; bottom: -8rem; width: 19rem; height: 19rem; border-radius: 0; background: rgb(var(--c-accent) / .2); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body :is(.b-voices, .c-hero, .c-duo-news) { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(120deg, rgb(var(--c-deep)), rgb(var(--c-footer))); }
+html.demo-rokhara body :is(.b-voices, .c-hero, .c-duo-news)::before { content: ""; position: absolute; z-index: -1; inset: auto; inset-block-end: -11rem; inset-inline-start: 36%; width: 26rem; height: 26rem; border-radius: 0; background: rgb(var(--c-soft) / .13); -webkit-mask: var(--art-rose) center / contain no-repeat; mask: var(--art-rose) center / contain no-repeat; }
+html.demo-rokhara body .c-duo-news::before { inset-block-end: -9rem; inset-inline-start: 55%; width: 18rem; height: 18rem; }
+html.demo-rokhara body .b-voices::after { display: none; }
+html.demo-rokhara[data-theme="dark"] body .b-voices-facts li { background: rgb(255 255 255 / .08); }
+html.demo-rokhara[data-theme="dark"] body .b-voices .rail-btn { border-color: rgb(255 255 255 / .28); background: rgb(255 255 255 / .06); color: #fff; }
+html.demo-rokhara[data-theme="dark"] body :is(.b-voice, .b-feat) { border: 1px solid rgb(var(--c-line)); background: rgb(var(--card-bg)); }
+html.demo-rokhara[data-theme="dark"] body .c-hero-ghost { border-color: rgb(255 255 255 / .4); }
+html.demo-rokhara[data-theme="dark"] body .b-news input { border: 1px solid rgb(255 255 255 / .25); background: rgb(var(--c-footer) / .55); color: #fff; }
+html.demo-rokhara[data-theme="dark"] body .b-news input::placeholder { color: rgb(255 255 255 / .75); }
+html.demo-rokhara[data-theme="dark"] body .b-news { background: linear-gradient(120deg, rgb(var(--c-primary) / .75), rgb(var(--c-deep))); }
+html.demo-rokhara[data-theme="dark"] body .c-duo-size { border: 1px solid rgb(var(--c-line)); background: linear-gradient(135deg, rgb(var(--tone-2)), rgb(var(--tone-1))); }
+html.demo-rokhara[data-theme="dark"] body :is(.c-duo-ico, .c-brand-mark) { background: rgb(var(--c-soft) / .16); color: rgb(var(--c-soft)); }
+html.demo-rokhara[data-theme="dark"] body .c-duo-news input { border: 1px solid rgb(255 255 255 / .25); background: rgb(var(--c-footer) / .6); color: #fff; }
+html.demo-rokhara[data-theme="dark"] body .c-amaze .c-am { --am-solid: rgb(var(--c-soft)); --c-surface: 42 27 36; --c-surface-2: 58 39 49; --c-ink: 247 236 240; --c-muted: 194 168 179; --c-line: 74 51 63; background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); }
+html.demo-rokhara[data-theme="dark"] body .c-amaze .c-am-add { background: rgb(var(--c-surface)); }
+html.demo-rokhara[data-theme="dark"] body .c-amaze .c-am-add:is(:hover, .is-added) { background: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
+html.demo-rokhara[data-theme="dark"] body .c-amaze .c-am-now { color: rgb(var(--c-soft)); }
+html.demo-rokhara body .c-amaze .c-amaze-track { gap: .75rem; border-radius: 0; }
+html.demo-rokhara body .c-amaze .c-amaze-track > li { border-radius: 18px; }
+@media (min-width: 1200px) { html.demo-rokhara body .c-amaze .c-amaze-track > li { width: calc((100% - 3rem) / 5); } }
+html.demo-rokhara body .related-posts { border: 0; }
+.rp-steps { display: none; }
+@media (min-width: 1024px) {
+  html.demo-rokhara body .post-aside .rp { align-content: space-evenly; }
+  html.demo-rokhara body .post-aside .rp-steps { display: grid; gap: .5rem; width: 100%; margin-top: .75rem; }
+  html.demo-rokhara body .post-aside .rp-steps span { padding: .6rem .9rem; border-radius: 12px; background: rgb(var(--c-soft) / .12); font-size: .86rem; font-weight: 700; }
+}
+html.demo-rokhara[data-theme="dark"] body :is(.cat-tile, .p-media, .pd-gallery-main, .pd-thumb, .c-arch, .fc-cat-media, .b-feat-media, .dl-arch, .dl-thumb) { --tone-1: 249 228 234; --tone-2: 244 214 223; --tone-3: 240 222 229; --tone-4: 238 217 225; --tone-5: 244 206 217; }
+html.demo-rokhara[data-theme="dark"] body .style-card { --tone-1: 51 33 43; --tone-2: 63 36 51; --tone-3: 46 30 40; --tone-4: 58 39 49; --tone-5: 67 39 55; border-color: rgb(var(--c-line)); background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); }
+html.demo-rokhara[data-theme="dark"] body .style-card .style-label { background: none; color: rgb(var(--c-ink)); }
+html.demo-rokhara[data-theme="dark"] body .style-card small { color: rgb(var(--c-muted)); }
+html.demo-rokhara body .c-amaze--ink { background: linear-gradient(120deg, rgb(var(--c-deep)), rgb(var(--c-deep-2))); }
+
+/* ---------- ۱۲) تبلت: ردیف‌های چهارتایی کامل بمانند و جای خالی نیفتد ---------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+  html.demo-rokhara body .p-grid, html.demo-rokhara body .post-mini-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; }
+  html.demo-rokhara body .c-brands { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  html.demo-rokhara body .post-aside { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+  html.demo-rokhara body .post-aside > * { margin: 0; }
+  html.demo-rokhara body .pd-gallery-main { flex: none; aspect-ratio: 4 / 3; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  html.demo-rokhara body .cm-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 640px) and (max-width: 767px) {
+  html.demo-rokhara body .pd-highlights { grid-template-columns: 1fr 1fr; }
+  html.demo-rokhara body .lg-summary { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1199px) { html.demo-rokhara body .c-amaze .c-amaze-track > li { width: calc((100% - 2.25rem) / 4); } }
+@media (max-width: 899px) { html.demo-rokhara body .c-amaze .c-amaze-track > li { width: calc((100% - 1.5rem) / 3); } }
+@media (max-width: 599px) { html.demo-rokhara body .c-amaze .c-amaze-track > li { width: calc((100% - .75rem) / 2); } }
+html.demo-rokhara body .account-form { padding: clamp(1.1rem, 2.4vw, 1.9rem); border: 1px solid rgb(var(--c-line)); border-radius: var(--card-r); background: rgb(var(--card-bg)); }
+@media (min-width: 640px) { html.demo-rokhara body .account-form .form-grid > .field:nth-child(odd):last-child { grid-column: 1 / -1; } }
+
+/* پیام ارسال‌شده در صفحه‌ی تماس */
+.ctx-done { display: grid; align-content: center; justify-items: center; gap: .75rem; padding: 3rem 1.5rem; border: 1px solid rgb(var(--c-line)); border-radius: var(--panel); background: rgb(var(--c-surface)); text-align: center; }
+.ctx-done[hidden] { display: none; }
+.ctx-done:focus { outline: 0; }
+.ctx-done svg { width: 11rem; margin-bottom: .5rem; }
+.ctx-done .d-a { fill: rgb(var(--c-primary)); } .ctx-done .d-b { fill: rgb(var(--tone-1)); } .ctx-done .d-c { fill: rgb(var(--c-soft)); }
+.ctx-done .d-l { fill: none; stroke: rgb(var(--c-accent)); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.ctx-done-title { font-size: 1.5rem; font-weight: 900; }
+.ctx-done .btn { margin-top: .75rem; }
+
+/* ---------- ۱۳) خوانایی ---------- */
+html.demo-rokhara:not([data-theme="dark"]) body main :is(.rating, .pd-stars, .account-tier) .icon { color: rgb(168 114 48); }
+html.demo-rokhara:not([data-theme="dark"]) body .b-voices-intro .pd-stars .icon { color: rgb(var(--c-gold)); }
+html.demo-rokhara:not([data-theme="dark"]) body .dl-thumb > span:last-child { color: rgb(var(--c-primary)); }
+html.demo-rokhara body .c-amaze .c-amaze-all, html.demo-rokhara body .c-amaze .c-amaze-all .icon { color: #fff; }
+html.demo-rokhara[data-theme="dark"] body .c-amaze .c-amaze-cd :is(span, strong) { color: #fff !important; }
+html.demo-rokhara .logo-name { white-space: nowrap; }
+@media (min-width: 768px) and (max-width: 1365px) {
+  html.demo-rokhara body .fh--mirror .fh-perks { flex-wrap: nowrap; gap: .75rem; }
+  html.demo-rokhara body .fh--mirror .fh-perks li { flex: 1 1 0; gap: .5rem; }
+  html.demo-rokhara body .fh--mirror .fh-perks :is(strong, small) { white-space: normal; }
+}
+@media (min-width: 1024px) and (max-width: 1365px) {
+  html.demo-rokhara .cats-panel .cat-bubbles { gap: .25rem; }
+  html.demo-rokhara .cats-panel .cat-bubbles > * { flex: 1 1 0; width: auto; min-width: 0; }
+  html.demo-rokhara .cats-panel .cat-bubble-ring { max-width: 84%; margin-inline: auto; }
+}

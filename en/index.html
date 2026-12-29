@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | Rokh Ara | Skincare and makeup store</title>
   <meta name="description" content="Rokh Ara, an online store for skin, hair and body care and makeup, with guaranteed authenticity and free shipping">
-  <meta name="theme-color" content="#FBF6EE">
+  <meta name="theme-color" content="#FCF7F8">
 
   <!-- سئو: پیش‌نمایش لینک در شبکه‌های اجتماعی و پیام‌رسان‌ها (Open Graph)
        بعد از انتشار سایت، اول آدرس og:image نشانی کامل دامنه‌ی خود را اضافه کنید -->
@@ -53,6 +53,9 @@
   <link rel="stylesheet" href="assets/css/dark.css?v=1.0.0">
   <script src="assets/js/theme.js?v=1.0.0"></script>
 
+  <!-- چیدمان و جزئیات گرافیکی رخ آرا (هدر، کارت‌ها و بخش‌های صفحه‌ها)؛ رنگ‌ها فقط از متغیرهای بالای style.css و dark.css می‌آیند -->
+  <link rel="stylesheet" href="assets/css/beauty-system.css?v=1.0.0">
+
   <!-- تغییرات شخصی خود را در custom.css بنویسید (همیشه آخر بارگذاری می‌شود) -->
   <link rel="stylesheet" href="assets/css/custom.css">
   <script>document.documentElement.classList.add('js');</script>
@@ -60,7 +63,7 @@
 <body>
   <!-- آیکون‌ها (طراحی اختصاصی قالب، خطی ۲۴×۲۴). استفاده: <svg class="icon"><use href="#i-search"/></svg> -->
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="hidden" aria-hidden="true" focusable="false">
-  <symbol id="i-rokhara" viewBox="0 0 40 40"><ellipse cx="20" cy="15.500" rx="10.200" ry="11.700" fill="none" stroke="currentColor" stroke-width="2.600"/><path d="M18.300 28.500h3.400v7.300a1.700 1.700 0 0 1-3.400 0Z" fill="currentColor"/><path d="M20 8.500c3.300 3.300 4.700 5.900 4.700 8.200a4.700 4.700 0 0 1-9.400 0c0-2.300 1.400-4.900 4.700-8.200Z" fill="currentColor"/></symbol>
+  <symbol id="i-rokhara" viewBox="0 0 48 56"><ellipse cx="24" cy="28" rx="24" ry="28" fill="currentColor"/><path d="M27.5 5.5C21.5 8 17.6 13 17 18.6c-.2 2-.1 3-.8 4.700-1 2.400-2.800 4.500-4 6.500-.7 1.200-.2 2 1 2.300.9.300 1.300.7 1.100 1.500-.2.700-.8 1.200-.7 1.900.1.600.8.800 1.300 1.100-.6.300-1.100.7-1.100 1.300 0 .9 1.100 1 1.100 1.900 0 1-.5 1.800-.2 2.900.5 1.800 2.400 2.300 4.400 2.200 1.800-.1 3.200.2 4 1.500.7 1.200.8 2.900.5 4.700 1 .1 5-.2 7.300-1.200-.6-3.200-.3-6 1-8.600C27 41 24 36.500 24.500 31c.5-6.500 6-9.500 6-16 0-3.800-1-7-3-9.500z" style="fill:rgb(var(--logo-face, 255 255 255))"/><path d="M31.500 9.500c6.500 4.800 10 11.200 10 18.300 0 6.200-2.600 11.600-7.200 15.400-5-3.200-7-7.200-6.500-11.900.6-6.300 5.700-9.800 5.700-15.900 0-2.200-.7-4.200-2-5.900z" style="fill:rgb(var(--logo-petal, 217 174 126))"/></symbol>
   <symbol id="i-logo" viewBox="0 0 40 40"><path d="M25.5 6.5a14 14 0 1 0 8 23.6A11.5 11.5 0 0 1 25.5 6.5Z" fill="currentColor"/><path d="M29.5 9.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9Z" fill="currentColor"/></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
@@ -135,7 +138,7 @@
 <!-- ===== پایان: نوار بالای صفحه ===== -->
 
 <!-- ===== شروع: هدر ===== -->
-<header class="site-header header--centered" id="site-header">
+<header class="site-header header--search" id="site-header">
   <div class="container-site header-main">
 
     <div class="header-start">
@@ -154,6 +157,14 @@
     <span class="logo-tag">Beauty</span>
   </span>
 </a>
+
+    <form class="header-search" role="search" action="shop.html" method="get">
+      <div class="search-field">
+        <label class="sr-only" for="header-q">Search the store</label>
+        <input id="header-q" type="search" name="q" placeholder="Search serum, sunscreen, lipstick…" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+      </div>
+    </form>
 
     <div class="header-actions">
 
@@ -217,6 +228,10 @@
                 </ul>
               </div>
 
+              <ul class="mega-perks" role="list">
+                <li><a href="routine.html"><span class="mega-perk-ic"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>Routine finder</strong><em>Three questions to your routine</em></span></a></li><li><a href="blog.html"><span class="mega-perk-ic"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><span><strong>Skin guide</strong><em>Short, useful articles</em></span></a></li>
+              </ul>
+
             </div>
 
             <div class="mega-promos">
@@ -253,14 +268,14 @@
               <div class="mega-col">
                 <p class="mega-col-title">Face</p>
                 <ul>
-                  <li><a href="shop.html?cat=foundation">Foundation and concealer</a></li><li><a href="shop.html?cat=blush">Blush and highlighter</a></li>
+                  <li><a href="shop.html?cat=foundation">Foundation and concealer</a></li><li><a href="shop.html?cat=blush">Blush and highlighter</a></li><li><a href="shop.html?cat=mini">Mini and travel sizes</a></li><li><a href="shop.html?cat=makeup">All face makeup</a></li>
                 </ul>
               </div>
 
               <div class="mega-col">
                 <p class="mega-col-title">Eyes and lips</p>
                 <ul>
-                  <li><a href="shop.html?cat=mascara">Mascara and eyeliner</a></li><li><a href="shop.html?cat=eyeshadow">Eyeshadow</a></li><li><a href="shop.html?cat=lipstick">Lipstick and balm</a></li>
+                  <li><a href="shop.html?cat=mascara">Mascara and eyeliner</a></li><li><a href="shop.html?cat=eyeshadow">Eyeshadow</a></li><li><a href="shop.html?cat=lipstick">Lipstick and balm</a></li><li><a href="shop.html?cat=makeup">All makeup</a></li>
                 </ul>
               </div>
 
@@ -270,6 +285,10 @@
                   <li><a href="product-lipstick-1.html"><span class="mega-thumb"><img src="assets/images/rokhara/products/lipstick-1.webp" alt="" width="56" height="72" loading="lazy" decoding="async"></span><span><strong>Long-Wear Matte Lipstick</strong><em><span class="num">$14</span> <small></small></em></span></a></li><li><a href="product-foundation-1.html"><span class="mega-thumb"><img src="assets/images/rokhara/products/foundation-1.webp" alt="" width="56" height="72" loading="lazy" decoding="async"></span><span><strong>Light Daily Foundation</strong><em><span class="num">$36</span> <small></small></em></span></a></li><li><a href="product-eyeshadow-1.html"><span class="mega-thumb"><img src="assets/images/rokhara/products/eyeshadow-1.webp" alt="" width="56" height="72" loading="lazy" decoding="async"></span><span><strong>Nude Eyeshadow Palette, 9 Shades</strong><em><span class="num">$36</span> <small></small></em></span></a></li>
                 </ul>
               </div>
+
+              <ul class="mega-perks" role="list">
+                <li><a href="compare.html"><span class="mega-perk-ic"><svg class="icon" aria-hidden="true"><use href="#i-compare"/></svg></span><span><strong>Compare products</strong><em>See shades and textures side by side</em></span></a></li><li><a href="contact.html"><span class="mega-perk-ic"><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg></span><span><strong>Shade advice</strong><em>We answer daily, 9 to 21</em></span></a></li>
+              </ul>
 
             </div>
 
@@ -307,14 +326,14 @@
               <div class="mega-col">
                 <p class="mega-col-title">Hair care</p>
                 <ul>
-                  <li><a href="shop.html?cat=haircare">All hair products</a></li>
+                  <li><a href="shop.html?cat=shampoo">Shampoo and conditioner</a></li><li><a href="shop.html?cat=hair-oil">Hair oils and serums</a></li><li><a href="shop.html?cat=hair-tools">Hair masks and tools</a></li><li><a href="shop.html?cat=haircare">All hair products</a></li>
                 </ul>
               </div>
 
               <div class="mega-col">
                 <p class="mega-col-title">Body care</p>
                 <ul>
-                  <li><a href="shop.html?cat=body">All body products</a></li>
+                  <li><a href="shop.html?cat=lotion">Body lotions and oils</a></li><li><a href="shop.html?cat=shower">Body wash and shower gel</a></li><li><a href="shop.html?cat=scrub">Body scrubs</a></li><li><a href="shop.html?cat=body">All body products</a></li>
                 </ul>
               </div>
 
@@ -324,6 +343,10 @@
                   <li><a href="product-hair-1.html"><span class="mega-thumb"><img src="assets/images/rokhara/products/hair-1.webp" alt="" width="56" height="72" loading="lazy" decoding="async"></span><span><strong>Strengthening Citrus Shampoo</strong><em><span class="num">$20</span> <small></small></em></span></a></li><li><a href="product-hair-4.html"><span class="mega-thumb"><img src="assets/images/rokhara/products/hair-4.webp" alt="" width="56" height="72" loading="lazy" decoding="async"></span><span><strong>Seven Herb Hair Oil</strong><em><span class="num">$28</span> <small></small></em></span></a></li><li><a href="product-body-1.html"><span class="mega-thumb"><img src="assets/images/rokhara/products/body-1.webp" alt="" width="56" height="72" loading="lazy" decoding="async"></span><span><strong>Almond Body Lotion</strong><em><span class="num">$19</span> <small></small></em></span></a></li>
                 </ul>
               </div>
+
+              <ul class="mega-perks" role="list">
+                <li><a href="faq.html"><span class="mega-perk-ic"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></span><span><strong>Free shipping</strong><em>On orders over $100</em></span></a></li><li><a href="contact.html"><span class="mega-perk-ic"><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg></span><span><strong>Free advice</strong><em>Tell us your hair type and we will help</em></span></a></li>
+              </ul>
 
             </div>
 
@@ -447,10 +470,10 @@
         <div class="m-sub" id="m-sub-2" hidden>
 
           <p class="m-sub-title">Face</p>
-          <ul><li><a href="shop.html?cat=foundation">Foundation and concealer</a></li><li><a href="shop.html?cat=blush">Blush and highlighter</a></li></ul>
+          <ul><li><a href="shop.html?cat=foundation">Foundation and concealer</a></li><li><a href="shop.html?cat=blush">Blush and highlighter</a></li><li><a href="shop.html?cat=mini">Mini and travel sizes</a></li><li><a href="shop.html?cat=makeup">All face makeup</a></li></ul>
 
           <p class="m-sub-title">Eyes and lips</p>
-          <ul><li><a href="shop.html?cat=mascara">Mascara and eyeliner</a></li><li><a href="shop.html?cat=eyeshadow">Eyeshadow</a></li><li><a href="shop.html?cat=lipstick">Lipstick and balm</a></li></ul>
+          <ul><li><a href="shop.html?cat=mascara">Mascara and eyeliner</a></li><li><a href="shop.html?cat=eyeshadow">Eyeshadow</a></li><li><a href="shop.html?cat=lipstick">Lipstick and balm</a></li><li><a href="shop.html?cat=makeup">All makeup</a></li></ul>
 
           <a class="m-all" href="shop.html?cat=makeup">View all Makeup</a>
         </div>
@@ -465,10 +488,10 @@
         <div class="m-sub" id="m-sub-3" hidden>
 
           <p class="m-sub-title">Hair care</p>
-          <ul><li><a href="shop.html?cat=haircare">All hair products</a></li></ul>
+          <ul><li><a href="shop.html?cat=shampoo">Shampoo and conditioner</a></li><li><a href="shop.html?cat=hair-oil">Hair oils and serums</a></li><li><a href="shop.html?cat=hair-tools">Hair masks and tools</a></li><li><a href="shop.html?cat=haircare">All hair products</a></li></ul>
 
           <p class="m-sub-title">Body care</p>
-          <ul><li><a href="shop.html?cat=body">All body products</a></li></ul>
+          <ul><li><a href="shop.html?cat=lotion">Body lotions and oils</a></li><li><a href="shop.html?cat=shower">Body wash and shower gel</a></li><li><a href="shop.html?cat=scrub">Body scrubs</a></li><li><a href="shop.html?cat=body">All body products</a></li></ul>
 
           <a class="m-all" href="shop.html?cat=haircare">View all Hair and body</a>
         </div>
@@ -582,7 +605,7 @@
       </div>
       <!-- آینه‌ی بخارگرفته: برای عوض کردن عکس، images/rokhara/home/hero-2 را جایگزین کنید -->
       <div class="rm" data-mirror>
-        <svg viewBox="0 0 430 640" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path class="rm-handle" d="M197 512h36l7 150a25 25 0 0 1-50 0z" fill="#D9B26F"/><path class="rm-ring" d="M418 264A203 253 0 1 1 12 264A203 253 0 1 1 418 264Z" fill="none" stroke="#D9B26F" stroke-width="16" pathLength="1"/></svg>
+        <svg viewBox="0 0 430 640" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path class="rm-handle" d="M197 512h36l7 150a25 25 0 0 1-50 0z" style="fill:rgb(var(--c-gold))"/><path class="rm-ring" d="M418 264A203 253 0 1 1 12 264A203 253 0 1 1 418 264Z" fill="none" style="stroke:rgb(var(--c-gold))" stroke-width="16" pathLength="1"/></svg>
         <div class="rm-glass"><img src="assets/images/rokhara/home/hero-2.webp" alt="A woman applying lipstick in a mirror" width="567" height="756" fetchpriority="high"></div>
         <p class="rm-hint" aria-hidden="true">Wipe the glass</p>
       </div>
@@ -597,8 +620,8 @@
   <!-- ===== پایان: هیرو ===== -->
 
   <!-- ===== شروع: دسته‌بندی‌ها ===== -->
-  <section class="section" aria-labelledby="cats-title">
-    <div class="container-site">
+  <section class="section cats" aria-labelledby="cats-title">
+    <div class="container-site cats-panel">
       <div class="section-head head-center reveal">
         <h2 class="section-title" id="cats-title">Shop by category</h2>
         <p class="section-sub">From the morning cleanse to the night cream, pick the category you need.</p>
@@ -1608,84 +1631,87 @@
   <!-- ===== پایان: پیشنهاد شگفت‌انگیز ===== -->
 
   <!-- ===== شروع: روتین کامل =====
-       نقطه‌های روی تصویر (hotspot) به ردیف همان محصول در فهرست کنار تصویر لینک می‌شوند.
-       جای نقطه‌ها با style="--x:…; --y:…" (درصد از راست و بالا) تنظیم می‌شود. -->
-  <section class="section lookbook lookbook--warm" id="lookbook" data-no-jump aria-labelledby="look-title">
-    <div class="container-site lookbook-grid">
-      <div class="lookbook-media reveal">
-        <img src="assets/images/rokhara/home/routine-set.webp" alt="Morning routine set: cleanser, serum, moisturizer and sunscreen" width="1122" height="1402" loading="lazy" decoding="async">
-        <div class="hs" style="--x:72%;--y:57%">
-          <a class="hotspot" href="#look-1" aria-label="1: Gentle Face Wash Gel"><span aria-hidden="true">+</span></a>
-          <div class="hs-card" data-product data-product-id="sr-cleanser-1" data-product-name="Gentle Face Wash Gel" data-product-price="21" data-product-image="assets/images/rokhara/products/cleanser-1.webp"><img src="assets/images/rokhara/products/cleanser-1.webp" alt="" width="64" height="80" loading="lazy" decoding="async"><span><strong>Gentle Face Wash Gel</strong><em><span class="num">$21</span> <small></small></em><a href="product-cleanser-1.html">Product details</a></span><button type="button" class="btn btn-primary hs-add" data-add-to-cart><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> <span data-cart-label>Add to cart</span></button></div>
+       با زدن هر مرحله (یا شماره‌ی روی عکس) همان مرحله باز می‌شود و عکس نزدیک آن عوض می‌شود.
+       جای شماره‌ها با style="--x:…; --y:…" (درصد از راست و بالا) تنظیم می‌شود. -->
+  <section class="section pt-0 look" id="lookbook" data-steps aria-labelledby="look-title">
+    <div class="container-site">
+      <div class="look-panel">
+        <div class="look-photo">
+          <img src="assets/images/rokhara/home/routine-set.webp" alt="Morning routine set: cleanser, serum, moisturizer and sunscreen" width="1122" height="1402" loading="lazy" decoding="async">
+          <button type="button" class="look-dot" style="--x:72%;--y:57%" data-step-to="1" aria-label="Step 1: Cleanse">1</button>
+          <button type="button" class="look-dot" style="--x:59%;--y:60%" data-step-to="2" aria-label="Step 2: Hydrate">2</button>
+          <button type="button" class="look-dot" style="--x:45%;--y:64%" data-step-to="3" aria-label="Step 3: Moisturize">3</button>
+          <button type="button" class="look-dot" style="--x:21%;--y:57%" data-step-to="4" aria-label="Step 4: Protect">4</button>
+          <div class="look-zoom" aria-hidden="true">
+            <img src="assets/images/rokhara/home/routine-1.webp" alt="" width="240" height="320" loading="lazy" decoding="async">
+            <img src="assets/images/rokhara/home/routine-2.webp" alt="" width="240" height="320" loading="lazy" decoding="async">
+            <img src="assets/images/rokhara/home/routine-3.webp" alt="" width="240" height="320" loading="lazy" decoding="async">
+            <img src="assets/images/rokhara/home/routine-4.webp" alt="" width="240" height="320" loading="lazy" decoding="async">
+          </div>
         </div>
-        <div class="hs" style="--x:59%;--y:60%">
-          <a class="hotspot" href="#look-2" aria-label="2: Hyaluronic Acid Hydrating Serum"><span aria-hidden="true">+</span></a>
-          <div class="hs-card" data-product data-product-id="sr-serum-1" data-product-name="Hyaluronic Acid Hydrating Serum" data-product-price="28" data-product-image="assets/images/rokhara/products/serum-1.webp"><img src="assets/images/rokhara/products/serum-1.webp" alt="" width="64" height="80" loading="lazy" decoding="async"><span><strong>Hyaluronic Acid Hydrating Serum</strong><em><span class="num">$28</span> <small></small></em><a href="product-serum-1.html">Product details</a></span><button type="button" class="btn btn-primary hs-add" data-add-to-cart><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> <span data-cart-label>Add to cart</span></button></div>
+        <div class="look-body">
+          <p class="look-kick"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg> Morning routine</p>
+          <h2 class="section-title" id="look-title">Four steps, five minutes</h2>
+          <p class="look-lead">Tap a step to see how to use it and which product it needs.</p>
+          <ol class="look-steps" role="list" data-look>
+            <!-- عکس هر مرحله: images/rokhara/home/routine-1 تا routine-4 -->
+            <li class="look-step is-open" data-step data-product data-product-id="sr-cleanser-1" data-product-name="Gentle Face Wash Gel" data-product-price="21" data-product-image="assets/images/rokhara/products/cleanser-1.webp">
+              <button type="button" class="look-step-head" data-step-to="1" aria-expanded="true" aria-controls="look-1"><span class="look-step-num">1</span><span>Cleanse</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="look-step-body" id="look-1"><div>
+                <p>Massage onto wet skin and rinse with lukewarm water after thirty seconds.</p>
+                <div class="look-buy">
+                  <img src="assets/images/rokhara/home/routine-1.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
+                  <span><a href="product-cleanser-1.html">Gentle Face Wash Gel</a><strong><span class="num">$21</span> <small></small></strong></span>
+                  <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Gentle Face Wash Gel to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div></div>
+            </li>
+            <li class="look-step" data-step data-product data-product-id="sr-serum-1" data-product-name="Hyaluronic Acid Hydrating Serum" data-product-price="28" data-product-image="assets/images/rokhara/products/serum-1.webp">
+              <button type="button" class="look-step-head" data-step-to="2" aria-expanded="false" aria-controls="look-2"><span class="look-step-num">2</span><span>Hydrate</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="look-step-body" id="look-2"><div>
+                <p>Spread two or three drops over damp skin with your fingertips.</p>
+                <div class="look-buy">
+                  <img src="assets/images/rokhara/home/routine-2.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
+                  <span><a href="product-serum-1.html">Hyaluronic Acid Hydrating Serum</a><strong><span class="num">$28</span> <small></small></strong></span>
+                  <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Hyaluronic Acid Hydrating Serum to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div></div>
+            </li>
+            <li class="look-step" data-step data-product data-product-id="sr-cream-1" data-product-name="Ceramide Moisturizer" data-product-price="39" data-product-image="assets/images/rokhara/products/cream-1.webp">
+              <button type="button" class="look-step-head" data-step-to="3" aria-expanded="false" aria-controls="look-3"><span class="look-step-num">3</span><span>Moisturize</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="look-step-body" id="look-3"><div>
+                <p>Take a pea-sized amount and spread it outward from the center of your face.</p>
+                <div class="look-buy">
+                  <img src="assets/images/rokhara/home/routine-3.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
+                  <span><a href="product-cream-1.html">Ceramide Moisturizer</a><strong><span class="num">$39</span> <small></small></strong></span>
+                  <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Ceramide Moisturizer to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div></div>
+            </li>
+            <li class="look-step" data-step data-product data-product-id="sr-sunscreen-1" data-product-name="Invisible Sunscreen SPF50" data-product-price="28" data-product-image="assets/images/rokhara/products/sunscreen-1.webp">
+              <button type="button" class="look-step-head" data-step-to="4" aria-expanded="false" aria-controls="look-4"><span class="look-step-num">4</span><span>Protect</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="look-step-body" id="look-4"><div>
+                <p>Apply fifteen minutes before going out and reapply during the day.</p>
+                <div class="look-buy">
+                  <img src="assets/images/rokhara/home/routine-4.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
+                  <span><a href="product-sunscreen-1.html">Invisible Sunscreen SPF50</a><strong><span class="num">$28</span> <small></small></strong></span>
+                  <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Invisible Sunscreen SPF50 to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div></div>
+            </li>
+          </ol>
+          <div class="look-foot">
+            <p><span>Full routine price</span><strong><span class="num">$116</span> <small></small></strong></p>
+            <button type="button" class="btn btn-primary" data-add-all><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> Add the full routine to cart</button>
+          </div>
         </div>
-        <div class="hs" style="--x:45%;--y:64%">
-          <a class="hotspot" href="#look-3" aria-label="3: Ceramide Moisturizer"><span aria-hidden="true">+</span></a>
-          <div class="hs-card" data-product data-product-id="sr-cream-1" data-product-name="Ceramide Moisturizer" data-product-price="39" data-product-image="assets/images/rokhara/products/cream-1.webp"><img src="assets/images/rokhara/products/cream-1.webp" alt="" width="64" height="80" loading="lazy" decoding="async"><span><strong>Ceramide Moisturizer</strong><em><span class="num">$39</span> <small></small></em><a href="product-cream-1.html">Product details</a></span><button type="button" class="btn btn-primary hs-add" data-add-to-cart><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> <span data-cart-label>Add to cart</span></button></div>
-        </div>
-        <div class="hs" style="--x:21%;--y:57%">
-          <a class="hotspot" href="#look-4" aria-label="4: Invisible Sunscreen SPF50"><span aria-hidden="true">+</span></a>
-          <div class="hs-card" data-product data-product-id="sr-sunscreen-1" data-product-name="Invisible Sunscreen SPF50" data-product-price="28" data-product-image="assets/images/rokhara/products/sunscreen-1.webp"><img src="assets/images/rokhara/products/sunscreen-1.webp" alt="" width="64" height="80" loading="lazy" decoding="async"><span><strong>Invisible Sunscreen SPF50</strong><em><span class="num">$28</span> <small></small></em><a href="product-sunscreen-1.html">Product details</a></span><button type="button" class="btn btn-primary hs-add" data-add-to-cart><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> <span data-cart-label>Add to cart</span></button></div>
-        </div>
-      </div>
-      <div class="lookbook-body reveal" style="--d:120ms">
-        <p class="eyebrow">Morning routine</p>
-        <h2 class="section-title" id="look-title">Four steps, five minutes</h2>
-        <p class="mt-3 text-muted">The four products marked on the photo, in order of use. Buy them one by one or add the whole routine to your cart.</p>
-        <ol class="look-list" data-look>
-          <!-- تصویر هر ردیف: images/rokhara/home/routine-1 تا routine-4 -->
-          <li class="look-item" id="look-1" data-product data-product-id="sr-cleanser-1" data-product-name="Gentle Face Wash Gel" data-product-price="21" data-product-image="assets/images/rokhara/products/cleanser-1.webp">
-            <span class="look-num" aria-hidden="true">1</span>
-            <img src="assets/images/rokhara/home/routine-1.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
-            <span class="look-info">
-              <a class="look-name" href="product-cleanser-1.html">Gentle Face Wash Gel</a>
-              <span class="look-price"><span class="num">$21</span> <span class="currency"></span></span>
-            </span>
-            <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Gentle Face Wash Gel to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
-          </li>
-          <li class="look-item" id="look-2" data-product data-product-id="sr-serum-1" data-product-name="Hyaluronic Acid Hydrating Serum" data-product-price="28" data-product-image="assets/images/rokhara/products/serum-1.webp">
-            <span class="look-num" aria-hidden="true">2</span>
-            <img src="assets/images/rokhara/home/routine-2.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
-            <span class="look-info">
-              <a class="look-name" href="product-serum-1.html">Hyaluronic Acid Hydrating Serum</a>
-              <span class="look-price"><span class="num">$28</span> <span class="currency"></span></span>
-            </span>
-            <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Hyaluronic Acid Hydrating Serum to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
-          </li>
-          <li class="look-item" id="look-3" data-product data-product-id="sr-cream-1" data-product-name="Ceramide Moisturizer" data-product-price="39" data-product-image="assets/images/rokhara/products/cream-1.webp">
-            <span class="look-num" aria-hidden="true">3</span>
-            <img src="assets/images/rokhara/home/routine-3.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
-            <span class="look-info">
-              <a class="look-name" href="product-cream-1.html">Ceramide Moisturizer</a>
-              <span class="look-price"><span class="num">$39</span> <span class="currency"></span></span>
-            </span>
-            <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Ceramide Moisturizer to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
-          </li>
-          <li class="look-item" id="look-4" data-product data-product-id="sr-sunscreen-1" data-product-name="Invisible Sunscreen SPF50" data-product-price="28" data-product-image="assets/images/rokhara/products/sunscreen-1.webp">
-            <span class="look-num" aria-hidden="true">4</span>
-            <img src="assets/images/rokhara/home/routine-4.webp" alt="" width="72" height="96" loading="lazy" decoding="async">
-            <span class="look-info">
-              <a class="look-name" href="product-sunscreen-1.html">Invisible Sunscreen SPF50</a>
-              <span class="look-price"><span class="num">$28</span> <span class="currency"></span></span>
-            </span>
-            <button type="button" class="icon-btn look-add" data-add-to-cart aria-label="Add Invisible Sunscreen SPF50 to cart"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
-          </li>
-        </ol>
-        <div class="look-total">
-          <span>Full routine price</span>
-          <strong><span class="num">$116</span> <span class="currency"></span></strong>
-        </div>
-        <button type="button" class="btn btn-primary btn-block" data-add-all><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> Add the full routine to cart</button>
       </div>
     </div>
   </section>
   <!-- ===== پایان: روتین ===== -->
 
   <!-- ===== شروع: پیشنهادهای فصل (اسلایدر کارت‌ها؛ تاریخ پایان حراج در data-countdown) ===== -->
-  <section class="section sale-zone" aria-labelledby="sale-title" data-rail data-rail-auto="5000">
+  <section class="section pt-0 sale-zone" aria-labelledby="sale-title" data-rail data-rail-auto="5000">
     <div class="container-site">
       <div class="section-head sale-head reveal">
         <div>
@@ -1783,12 +1809,16 @@
           </li>
         </ul>
       </div>
+    </div>
+  </section>
+  <!-- ===== پایان: پیشنهادهای فصل ===== -->
 
-      <!-- بنر سرم‌ها: متن و دکمه سمت راست، محصولات سمت چپ -->
+  <!-- ===== شروع: بنر سرم‌ها (متن یک طرف، چهار محصول با قیمت طرف دیگر) ===== -->
+  <section class="section pt-0" aria-labelledby="serum-title">
+    <div class="container-site">
       <div class="knit-banner">
         <div class="knit-text">
-          <p class="knit-kicker"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg> For thirsty winter skin</p>
-          <h3 class="knit-title">Hydrating serums <span>Up to 20% off</span></h3>
+          <h2 class="knit-title" id="serum-title">Hydrating serums <span>Up to 20% off</span></h2>
           <p class="knit-note">Hyaluronic acid, vitamin C and niacinamide: light, fast-absorbing and easy to wear under makeup.</p>
           <div class="knit-actions">
             <a class="btn btn-primary" href="shop.html?cat=serum">Shop serums <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -1796,12 +1826,12 @@
           </div>
         </div>
         <ul class="knit-tiles" role="list" aria-label="Serum samples">
-          <li><a href="product-serum-1.html"><img src="assets/images/rokhara/products/serum-1.webp" alt="Hyaluronic Acid Hydrating Serum" width="720" height="960" loading="lazy" decoding="async"></a></li><li><a href="product-serum-2.html"><img src="assets/images/rokhara/products/serum-2.webp" alt="Vitamin C Brightening Serum" width="720" height="960" loading="lazy" decoding="async"></a></li><li><a href="product-serum-3.html"><img src="assets/images/rokhara/products/serum-3.webp" alt="Niacinamide and Zinc Serum" width="720" height="960" loading="lazy" decoding="async"></a></li><li><a href="product-serum-4.html"><img src="assets/images/rokhara/products/serum-4.webp" alt="Gentle Retinol Night Serum" width="720" height="960" loading="lazy" decoding="async"></a></li>
+          <li><a href="product-serum-1.html"><span class="knit-pic"><img src="assets/images/rokhara/products/serum-1.webp" alt="" width="720" height="960" loading="lazy" decoding="async"></span><strong>Hyaluronic Acid Hydrating Serum</strong><em><span class="num">$28</span> <small></small></em></a></li><li><a href="product-serum-2.html"><span class="knit-pic"><img src="assets/images/rokhara/products/serum-2.webp" alt="" width="720" height="960" loading="lazy" decoding="async"></span><strong>Vitamin C Brightening Serum</strong><em><span class="num">$42</span> <small></small></em></a></li><li><a href="product-serum-3.html"><span class="knit-pic"><img src="assets/images/rokhara/products/serum-3.webp" alt="" width="720" height="960" loading="lazy" decoding="async"></span><strong>Niacinamide and Zinc Serum</strong><em><span class="num">$31</span> <small></small></em></a></li><li><a href="product-serum-4.html"><span class="knit-pic"><img src="assets/images/rokhara/products/serum-4.webp" alt="" width="720" height="960" loading="lazy" decoding="async"></span><strong>Gentle Retinol Night Serum</strong><em><span class="num">$39</span> <small></small></em></a></li>
         </ul>
       </div>
     </div>
   </section>
-  <!-- ===== پایان: پیشنهادهای فصل ===== -->
+  <!-- ===== پایان: بنر سرم‌ها ===== -->
 
   <!-- ===== شروع: خرید بر اساس نوع پوست ===== -->
   <section class="section pt-0" aria-labelledby="style-title">
@@ -1811,10 +1841,10 @@
         <p class="section-sub">Choose your skin type to see the products that suit it.</p>
       </div>
       <ul class="style-row" role="list">
-        <li class="reveal" style="--d:0ms"><a class="style-card" href="shop.html?cat=skin-dry"><img src="assets/images/rokhara/home/skin-dry.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span>Dry skin</span></a></li>
-        <li class="reveal" style="--d:60ms"><a class="style-card" href="shop.html?cat=skin-oily"><img src="assets/images/rokhara/home/skin-oily.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span>Oily skin</span></a></li>
-        <li class="reveal" style="--d:120ms"><a class="style-card" href="shop.html?cat=skin-sensitive"><img src="assets/images/rokhara/home/skin-sensitive.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span>Sensitive skin</span></a></li>
-        <li class="reveal" style="--d:180ms"><a class="style-card" href="shop.html?cat=skin-combo"><img src="assets/images/rokhara/home/skin-combo.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span>Combination skin</span></a></li>
+        <li class="reveal" style="--d:0ms"><a class="style-card" href="shop.html?cat=skin-dry"><img src="assets/images/rokhara/home/skin-dry.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span class="style-label"><strong>Dry skin</strong><small>Hydration and nourishment</small><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li class="reveal" style="--d:60ms"><a class="style-card" href="shop.html?cat=skin-oily"><img src="assets/images/rokhara/home/skin-oily.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span class="style-label"><strong>Oily skin</strong><small>Light and oil-free</small><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li class="reveal" style="--d:120ms"><a class="style-card" href="shop.html?cat=skin-sensitive"><img src="assets/images/rokhara/home/skin-sensitive.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span class="style-label"><strong>Sensitive skin</strong><small>Gentle and calm</small><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li class="reveal" style="--d:180ms"><a class="style-card" href="shop.html?cat=skin-combo"><img src="assets/images/rokhara/home/skin-combo.webp" alt="" width="600" height="750" loading="lazy" decoding="async"><span class="style-label"><strong>Combination skin</strong><small>Balanced for every day</small><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
       </ul>
     </div>
   </section>
@@ -1855,7 +1885,7 @@
 
   <!-- ===== شروع: مجله‌ی زیبایی ===== -->
   <section class="section pt-0" aria-labelledby="journal-title">
-    <div class="container-site">
+    <div class="container-site journal-panel">
       <div class="section-head reveal">
         <h2 class="section-title" id="journal-title">From the beauty journal</h2>
         <a class="link-more" href="blog.html">All articles <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>

@@ -1,13 +1,12 @@
 /* =========================================================================
    موشن‌های مخصوص رخ آرا
-   ۱) آینه‌ی بخارگرفته   ۲) روتین با اسکرول   ۳) رد رنگ محصول   ۴) پرواز به سبد   ۵) کارت زمستان   ۶) حرکت خودکار ردیف‌ها
+   ۱) آینه‌ی بخارگرفته   ۲) روتین چهار مرحله‌ای   ۳) رد رنگ محصول   ۴) پرواز به سبد   ۵) کارت زمستان   ۶) حرکت خودکار ردیف‌ها
    برای خاموش کردن هر کدام، مقدارش را false کنید. اگر MAHTAB_MOTION در motion.js خاموش باشد
    یا کاربر «کاهش حرکت» را روشن کرده باشد، حالت بدون حرکت نمایش داده می‌شود.
    ========================================================================= */
 var ROKH_MOTION = {
   mirror: true, // بخار روی آینه‌ی صفحه‌ی اصلی
   fogBack: true, // بخار آرام‌آرام برگردد
-  routine: true, // چسبیدن بخش روتین هنگام اسکرول
   smear: true, // رد رنگ پشت عکس محصول
   fly: true, // پرواز عکس به سبد
   rows: true, // حرکت خودکار ردیف دسته‌ها و محصول‌ها
@@ -149,87 +148,25 @@ var ROKH_MOTION = {
     else photo.addEventListener('load', start, { once: true });
   }
 
-  /* ---------- ۲) روتین با اسکرول ---------- */
-  // مرکز هر محصول روی عکس routine-set، به درصد از چپ و بالا؛ با عوض کردن عکس این چهار نقطه را هم عوض کنید
-  var SPOTS = [[28, 57], [41, 60], [55.5, 64], [79, 57]];
+  /* ---------- ۲) روتین چهار مرحله‌ای ---------- */
+  // زدن هر مرحله یا شماره‌ی روی عکس، همان مرحله را باز می‌کند و عکس نزدیک را عوض می‌کند
   function initRoutine() {
-    var sec = $('#lookbook');
-    if (!sec || still || !ROKH_MOTION.routine) return;
-    var grid = $('.lookbook-grid', sec), media = $('.lookbook-media', sec), body = $('.lookbook-body', sec);
-    var rows = $$('.look-item', sec), base = $('img', media), header = $('.site-header');
-    if (rows.length !== SPOTS.length || !base) return;
-
-    var shelf = document.createElement('div');
-    shelf.className = 'rt-shelf';
-    media.insertBefore(shelf, base);
-    shelf.appendChild(base);
-    var lens = document.createElement('div');
-    lens.className = 'rt-lens';
-    shelf.appendChild(lens);
-    var close = document.createElement('div');
-    close.className = 'rt-close';
-    close.setAttribute('aria-hidden', 'true');
-    rows.forEach(function (row) {
-      var im = document.createElement('img');
-      im.src = $('img', row).getAttribute('src'); im.alt = '';
-      close.appendChild(im);
+    var sec = $('[data-steps]');
+    if (!sec) return;
+    var steps = $$('[data-step]', sec), dots = $$('.look-dot', sec), zoom = $('.look-zoom', sec), shots = $$('img', zoom);
+    var open = function (n) {
+      steps.forEach(function (el, i) {
+        el.classList.toggle('is-open', i === n);
+        $('.look-step-head', el).setAttribute('aria-expanded', String(i === n));
+      });
+      dots.forEach(function (el, i) { el.classList.toggle('is-on', i === n); });
+      shots.forEach(function (el, i) { el.classList.toggle('is-on', i === n); });
+      zoom.classList.add('is-live');
+    };
+    $$('[data-step-to]', sec).forEach(function (btn) {
+      btn.addEventListener('click', function () { open(Number(btn.dataset.stepTo) - 1); });
     });
-    media.appendChild(close);
-    var shots = $$('img', close);
-    var on = false, top = 0, cur = -1, goal = 0, running = false;
-
-    var place = function (p) {
-      var i = Math.min(3, Math.floor(p)), f = p - i, t = i < 3 ? clamp((f - 0.68) / 0.32, 0, 1) : 0;
-      t = t * t * (3 - 2 * t);
-      var a = SPOTS[i], b = SPOTS[Math.min(3, i + 1)], now = t > 0.5 ? i + 1 : i;
-      var w = shelf.clientWidth, h = shelf.clientHeight, iw = base.naturalWidth || 756, ih = base.naturalHeight || 945;
-      var k = Math.max(w / iw, h / ih), py = w / h > 1 ? 0.35 : 0.5; // قاب پهن گوشی: کمی از بالای عکس بیشتر دیده شود
-      base.style.objectPosition = '50% ' + py * 100 + '%';
-      var x = (a[0] + (b[0] - a[0]) * t) / 100, y = (a[1] + (b[1] - a[1]) * t - Math.sin(t * Math.PI) * 9) / 100;
-      lens.style.left = w / 2 + (x - 0.5) * iw * k + 'px';
-      lens.style.top = (h - ih * k) * py + y * ih * k + 'px';
-      lens.style.width = k * iw * 0.238 + 'px';
-      shots.forEach(function (s, n) {
-        var o = n <= i ? 1 : n === i + 1 ? t : 0;
-        s.style.clipPath = 'circle(' + o * 160 + '% at 50% 100%)';
-        s.style.transform = 'scale(' + (1.16 - 0.16 * o) + ')';
-      });
-      rows.forEach(function (r, n) {
-        r.classList.toggle('is-on', n === now);
-        r.style.setProperty('--fill', clamp(p - n, 0, 1));
-      });
-      sec.dataset.step = now + 1;
-    };
-    var step = function () {
-      if (!on) { running = false; return; }
-      var d = goal - cur;
-      if (Math.abs(d) < 0.001) { cur = goal; place(cur); running = false; return; }
-      cur += d * 0.14;
-      place(cur);
-      requestAnimationFrame(step);
-    };
-    var read = function () {
-      if (!on) return;
-      var r = sec.getBoundingClientRect(), len = r.height - grid.offsetHeight;
-      goal = clamp((top - r.top) / len, 0, 1) * 4;
-      if (cur < 0) cur = goal;
-      if (!running) { running = true; requestAnimationFrame(step); }
-    };
-    var fit = function () {
-      top = header && getComputedStyle(header).position === 'sticky' ? header.offsetHeight : 0;
-      sec.style.setProperty('--rt-top', top + 'px');
-      sec.classList.add('is-pinned');
-      // جا نمی‌شود (گوشی خیلی کوتاه یا گوشی خوابیده): همان چیدمان ساده می‌ماند
-      var wide = window.innerWidth >= 1024, room = window.innerHeight - top;
-      on = wide ? body.scrollHeight + 32 <= room : body.scrollHeight + 270 <= room;
-      sec.classList.toggle('is-pinned', on);
-      if (on) { place(Math.max(cur, 0)); read(); }
-    };
-    fit();
-    window.addEventListener('scroll', read, { passive: true });
-    var W = window.innerWidth;
-    window.addEventListener('resize', function () { if (window.innerWidth !== W || window.innerWidth >= 1024) { W = window.innerWidth; fit(); } });
-    window.addEventListener('load', fit);
+    open(0);
   }
 
   /* ---------- ۳) رد رنگ در صفحه‌ی محصول ---------- */

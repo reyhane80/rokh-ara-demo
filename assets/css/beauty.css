@@ -42,7 +42,7 @@ html[dir="ltr"] .sv-steps li::before { content: counter(sv); }
 
 /* دایره‌های دسته‌بندی صفحه‌ی اصلی با رنگ همین قالب */
 .demo-rokhara .cat-bubble-icon { background: linear-gradient(135deg, rgb(var(--c-primary)), rgb(var(--c-topbar))); }
-.demo-rokhara .cat-bubble-ring { background: conic-gradient(from 210deg, rgb(var(--c-primary)), #D9B36A, #EE9DB2, rgb(var(--c-primary))); }
+.demo-rokhara .cat-bubble-ring { background: conic-gradient(from 210deg, rgb(var(--c-primary)), rgb(var(--c-gold)), rgb(var(--c-soft)), rgb(var(--c-primary))); }
 
 /* خط مراحل سفارش: از هر مرحله به مرحله‌ی قبل کشیده می‌شود و از صفحه بیرون نمی‌زند */
 .demo-rokhara .order-timeline li { text-align: center; }
@@ -57,14 +57,14 @@ html[dir="ltr"] .sv-steps li::before { content: counter(sv); }
 
 /* خوانایی چند نوشته‌ی کوچک در حالت تاریک */
 .demo-rokhara[data-theme="dark"] :is(.offer-body .offer-btn:not(:hover), .knit-kicker, .b-eyebrow--chip) { color: rgb(var(--c-primary-ink)); }
-.demo-rokhara .b-feat { --f-line: 150 50 84; }
-.demo-rokhara[data-theme="dark"] .b-feat { --f-line: 244 168 188; }
-.demo-rokhara[data-theme="dark"] .c-amaze:not(.am-x, .c-amaze--ink) .c-amaze-cd :is(span, strong) { color: #17332a !important; }
+.demo-rokhara .b-feat { --f-line: var(--c-accent-ink); }
+.demo-rokhara[data-theme="dark"] .b-feat { --f-line: var(--c-soft); }
+.demo-rokhara[data-theme="dark"] .c-amaze:not(.am-x, .c-amaze--ink) .c-amaze-cd :is(span, strong) { color: rgb(var(--c-deep)) !important; }
 .demo-rokhara[data-theme="dark"] .offer-off small { color: #fff; }
 
 /* تقسیم رنگ‌ها: هر چیزی که «خرید» است سبز، جزئیات و تخفیف صورتی، زمینه کرم */
 .demo-rokhara .logo-mark { color: rgb(var(--c-primary)); }
-.demo-rokhara .site-footer .logo-mark, .demo-rokhara footer .logo-mark { color: #e9c9a4; }
+.demo-rokhara .site-footer .logo-mark, .demo-rokhara footer .logo-mark { color: rgb(var(--c-gold)); }
 .demo-rokhara[data-theme="dark"] .logo-mark { color: rgb(var(--c-primary-ink)); }
 .demo-rokhara body .p-card .p-foot :is(.p-add, .p-add-mini) { background: rgb(var(--tone-3)); color: rgb(var(--c-topbar)); }
 .demo-rokhara[data-theme="dark"] body .p-card .p-foot :is(.p-add, .p-add-mini) { color: rgb(var(--c-primary-ink)); }
@@ -78,11 +78,11 @@ html[dir="ltr"] .sv-steps li::before { content: counter(sv); }
 .demo-rokhara .offer-kicker { opacity: 1; }
 .demo-rokhara[data-theme="dark"] :is(.dl-price .num, .dl-price .num-sep) { color: rgb(var(--c-accent-ink)); }
 .demo-rokhara[data-theme="dark"] :is(.offer-off, .offer-off small) { color: #fff; }
-.demo-rokhara .offer-kicker { color: #fde7ec; }
+.demo-rokhara .offer-kicker { color: rgb(var(--c-deep-ink)); }
 .demo-rokhara .offer-body:not(:has(.offer-cd)) .offer-kicker { color: rgb(var(--c-accent-ink)); }
 
 /* کاشی «محصولات تازه»: سایه‌ی پشت نوشته تا بالای متن می‌رسد */
-.demo-rokhara .picks-spot::after { background: linear-gradient(to top, rgb(12 34 27 / .92), rgb(12 34 27 / .72) 55%, rgb(12 34 27 / .25) 85%, transparent); }
+.demo-rokhara .picks-spot::after { background: linear-gradient(to top, rgb(var(--c-deep) / .92), rgb(var(--c-deep) / .72) 55%, rgb(var(--c-deep) / .25) 85%, transparent); }
 
 /* نسخه‌ی چپ‌چین: راهنمای فیلد ایمیل از چپ شروع شود و نام انگلیسی کوتاه نشود */
 html.demo-rokhara[dir="ltr"] :is(input, textarea)[dir="ltr"], html.demo-rokhara[dir="ltr"] :is(input, textarea)[dir="ltr"]::placeholder { direction: ltr; text-align: left; }
@@ -103,4 +103,4 @@ html.demo-rokhara body .b-feat-media img { padding: 0; object-fit: cover; border
 html.demo-rokhara body .b-feat-picks img { padding: 0; object-fit: cover; }
 html.demo-rokhara body .c-amaze .c-am-media img { object-fit: cover; }
 /* سایه‌ی کاشی «محصولات تازه» فقط پشت نوشته است تا عکس دیده شود */
-.demo-rokhara .picks-spot::after { background: linear-gradient(to top, rgb(12 34 27 / .92), rgb(12 34 27 / .74) 11rem, rgb(12 34 27 / .3) 17rem, transparent 23rem); }
+.demo-rokhara .picks-spot::after { background: linear-gradient(to top, rgb(var(--c-deep) / .92), rgb(var(--c-deep) / .74) 11rem, rgb(var(--c-deep) / .3) 17rem, transparent 23rem); }

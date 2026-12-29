@@ -7,7 +7,7 @@
      am-x am-berry     توت (بنفش و صورتی)
      am-x am-gold      شب و طلا (لوکس)
      am-x am-emerald   زمردی (سبز)
-     am-x am-rokhara      سبز تا یشمی
+     am-x am-rokhara      رنگ برند
    بدون این دو کلاس، همان طرح کرم اولیه نمایش داده می‌شود.
    مثال: <div class="c-amaze c-amaze--cream am-x am-gold" …>
    ========================================================================= */
@@ -43,37 +43,37 @@
 
 /* غروب: نارنجی آتشین تا سرخابی */
 .c-amaze.am-sunset {
-  background: linear-gradient(115deg, #b14366 0%, #C2264B 55%, #7A1F5C 100%);
-  --am-ink: #fff; --am-title: #fff; --am-digit: #FFE2A8; --am-solid: #C2264B;
-  --am-badge: #FFE2A8; --am-badge-ink: #C2264B; --am-pill: linear-gradient(90deg, #b14366, #C2264B);
-  --am-pill-a: #b14366; --am-pill-b: #E2264F; --am-glow1: rgb(255 196 90 / .55); --am-glow2: rgb(255 80 140 / .45);
+  background: linear-gradient(115deg, #b14373 0%, #C2264B 55%, #7A1F5C 100%);
+  --am-ink: #fff; --am-title: #fff; --am-digit: #eeb9d0; --am-solid: #C2264B;
+  --am-badge: #eeb9d0; --am-badge-ink: #C2264B; --am-pill: linear-gradient(90deg, #b14373, #C2264B);
+  --am-pill-a: #b14373; --am-pill-b: #E2264F; --am-glow1: rgb(255 196 90 / .55); --am-glow2: rgb(255 80 140 / .45);
 }
 /* توت: بنفش و سرخابی */
 .c-amaze.am-berry {
   background: linear-gradient(120deg, #5B1E5F 0%, #8E2A6B 50%, #D2416E 100%);
-  --am-ink: #fff; --am-title: #fff; --am-digit: #FFC7DA; --am-solid: #8E2A6B;
-  --am-badge: #FFC7DA; --am-badge-ink: #5B1E5F; --am-pill: linear-gradient(90deg, #D2416E, #8E2A6B);
+  --am-ink: #fff; --am-title: #fff; --am-digit: #f4d2e1; --am-solid: #8E2A6B;
+  --am-badge: #f4d2e1; --am-badge-ink: #5B1E5F; --am-pill: linear-gradient(90deg, #D2416E, #8E2A6B);
   --am-pill-a: #FF7BA5; --am-pill-b: #B4337A; --am-glow1: rgb(255 120 180 / .45); --am-glow2: rgb(160 90 255 / .4);
 }
 /* شب و طلا: لوکس */
 .c-amaze.am-gold {
-  background: linear-gradient(125deg, #131d19 0%, #18382b 60%, #224e3c 100%);
-  --am-ink: #F6E7CF; --am-title: #F2C46D; --am-digit: #F2C46D; --am-solid: #9e3c5b;
-  --am-badge: linear-gradient(135deg, #F7D58B, #C98B2E); --am-badge-ink: #11291f; --am-pill: linear-gradient(90deg, #E0A548, #ab4162);
-  --am-pill-a: #F7D58B; --am-pill-b: #C98B2E; --am-glow1: rgb(242 196 109 / .35); --am-glow2: rgb(171 74 105 / .35);
+  background: linear-gradient(125deg, #1d1317 0%, #381826 60%, #4e2235 100%);
+  --am-ink: #f4d1e0; --am-title: #F2C46D; --am-digit: #F2C46D; --am-solid: #9e3c67;
+  --am-badge: linear-gradient(135deg, #F7D58B, #C98B2E); --am-badge-ink: #29111b; --am-pill: linear-gradient(90deg, #E0A548, #ab416f);
+  --am-pill-a: #F7D58B; --am-pill-b: #C98B2E; --am-glow1: rgb(242 196 109 / .35); --am-glow2: rgb(171 74 116 / .35);
 }
 /* زمردی: سبز تیره و نعنایی */
 .c-amaze.am-emerald {
   background: linear-gradient(120deg, #0F3D34 0%, #17614F 55%, #2E8C6E 100%);
-  --am-ink: #EFFFF8; --am-title: #fff; --am-digit: #B8F5D8; --am-solid: #17614F;
-  --am-badge: #B8F5D8; --am-badge-ink: #0F3D34; --am-pill: linear-gradient(90deg, #b14366, #D2416E);
+  --am-ink: #fcf2f6; --am-title: #fff; --am-digit: #f0bdd3; --am-solid: #17614F;
+  --am-badge: #f0bdd3; --am-badge-ink: #0F3D34; --am-pill: linear-gradient(90deg, #b14373, #D2416E);
   --am-pill-a: #6EE7B7; --am-pill-b: #17A673; --am-glow1: rgb(120 240 190 / .35); --am-glow2: rgb(255 200 120 / .3);
 }
 
-/* سرو: سبز یشمی تا سبز شب */
+/* رز و آلویی */
 .c-amaze.am-rokhara {
-  background: linear-gradient(115deg, #3E8F72 0%, #2C6650 50%, #12382E 100%);
-  --am-ink: #F1FAF5; --am-title: #fff; --am-digit: #F3DDA6; --am-solid: #2C6650;
-  --am-badge: #F3DDA6; --am-badge-ink: #1C4637; --am-pill: linear-gradient(90deg, #C25579, #A83C5F);
-  --am-pill-a: #6DB497; --am-pill-b: #2C6650; --am-glow1: rgb(196 240 214 / .4); --am-glow2: rgb(243 221 166 / .28);
+  background: linear-gradient(115deg, rgb(var(--c-primary)) 0%, rgb(var(--c-deep-2)) 55%, rgb(var(--c-deep)) 100%);
+  --am-ink: rgb(var(--c-deep-ink)); --am-title: #fff; --am-digit: rgb(var(--c-soft)); --am-solid: rgb(var(--c-deep-2));
+  --am-badge: rgb(var(--c-soft)); --am-badge-ink: rgb(var(--c-deep)); --am-pill: rgb(var(--c-deep-2));
+  --am-pill-a: rgb(var(--c-soft)); --am-pill-b: rgb(var(--c-deep-2)); --am-glow1: rgb(var(--c-soft) / .3); --am-glow2: rgb(var(--c-gold) / .18);
 }

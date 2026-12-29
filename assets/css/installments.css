@@ -15,7 +15,7 @@
 
 /* ---------- پنجره‌ی شرایط ---------- */
 .inst-dlg { width: min(30rem, calc(100% - 2rem)); padding: 0; border: 0; border-radius: 24px; background: rgb(var(--c-surface)); color: rgb(var(--c-ink)); box-shadow: 0 30px 70px -30px rgb(0 0 0 / .55); }
-.inst-dlg::backdrop { background: rgb(9 19 15 / .45); backdrop-filter: blur(3px); }
+.inst-dlg::backdrop { background: rgb(19 9 13 / .45); backdrop-filter: blur(3px); }
 .inst-dlg-box { position: relative; padding: 1.6rem 1.5rem 1.4rem; }
 .inst-dlg-close { position: absolute; top: .8rem; inset-inline-end: .8rem; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border: 1px solid rgb(var(--c-line)); border-radius: 50%; background: transparent; color: rgb(var(--c-ink)); cursor: pointer; }
 .inst-dlg-close .icon { width: 1rem; height: 1rem; }

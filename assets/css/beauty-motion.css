@@ -1,40 +1,40 @@
 /* =========================================================================
    موشن‌های مخصوص رخ آرا (همراه js/beauty-motion.js)
-   آینه‌ی بخارگرفته، روتین با اسکرول، رد رنگ در صفحه‌ی محصول و پرواز به سبد
+   آینه‌ی بخارگرفته، رد رنگ در صفحه‌ی محصول و پرواز به سبد
    ========================================================================= */
 
 /* ۱) هیروی آینه */
-.demo-rokhara .fh--mirror { --hero: 23 56 44; --gold: #D9B26F; padding-block: clamp(1.5rem, 3vw, 2.5rem) 0; background: rgb(var(--hero)); color: #fff; overflow: hidden; }
+.demo-rokhara .fh--mirror { --hero: var(--c-deep); --gold: rgb(var(--c-gold)); padding-block: clamp(1.5rem, 3vw, 2.5rem) 0; background: rgb(var(--hero)); color: #fff; overflow: hidden; }
 .demo-rokhara .fh--mirror .fh-text { padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
-.demo-rokhara .fh--mirror .fh-chip { background: rgb(255 255 255 / .12); color: #F6D9E0; }
+.demo-rokhara .fh--mirror .fh-chip { background: rgb(255 255 255 / .12); color: rgb(var(--c-deep-ink)); }
 .demo-rokhara .fh--mirror .fh-title, .demo-rokhara .fh--mirror .fh-title-accent, .demo-rokhara .fh--mirror .fh-proof-text strong { color: #fff; }
-.demo-rokhara .fh--mirror .fh-title-accent { color: #F4B6C5; }
+.demo-rokhara .fh--mirror .fh-title-accent { color: rgb(var(--c-soft)); }
 .demo-rokhara .fh--mirror .fh-title-accent::after { content: none; }
-.demo-rokhara .fh--mirror :is(.fh-lead, .fh-proof-text) { color: #DBE6DF; }
+.demo-rokhara .fh--mirror :is(.fh-lead, .fh-proof-text) { color: rgb(var(--c-deep-ink)); }
 .demo-rokhara .fh--mirror .fh-proof-thumbs img { border-color: rgb(var(--hero)); }
-html.demo-rokhara body .fh--mirror .btn-primary { background: #F4B6C5; border-color: #F4B6C5; color: #3B1020; }
+html.demo-rokhara body .fh--mirror .btn-primary { background: rgb(var(--c-soft)); border-color: rgb(var(--c-soft)); color: rgb(var(--c-deep)); }
 html.demo-rokhara body .fh--mirror .btn-primary:hover { background: #fff; border-color: #fff; }
 html.demo-rokhara body .fh--mirror .btn-outline { background: transparent; border-color: rgb(255 255 255 / .55); color: #fff; }
-html.demo-rokhara body .fh--mirror .btn-outline:hover { background: #fff; color: #17382C; }
+html.demo-rokhara body .fh--mirror .btn-outline:hover { background: #fff; color: rgb(var(--c-deep)); }
 .demo-rokhara .fh--mirror .fh-perks { border-color: rgb(255 255 255 / .2); background: rgb(255 255 255 / .07); }
 .demo-rokhara .fh--mirror .fh-perks li + li { border-color: rgb(255 255 255 / .18); }
 .demo-rokhara .fh--mirror .fh-perks strong { color: #fff; }
-.demo-rokhara .fh--mirror .fh-perks small { color: #DBE6DF; }
-.demo-rokhara .fh--mirror .fh-perk-icon { background: rgb(255 255 255 / .12); color: #F4B6C5; }
+.demo-rokhara .fh--mirror .fh-perks small { color: rgb(var(--c-deep-ink)); }
+.demo-rokhara .fh--mirror .fh-perk-icon { background: rgb(255 255 255 / .12); color: rgb(var(--c-soft)); }
 
 .rm { position: relative; align-self: end; width: min(100%, 25rem); margin-inline: auto; aspect-ratio: 430 / 640; }
 .rm > svg { position: absolute; inset: 0 0 auto; width: 100%; height: auto; }
-.rm-glass { position: absolute; left: 5.6%; top: 3.7%; width: 88.8%; height: 75.2%; border-radius: 50%; overflow: hidden; background: #CFD8D2; }
+.rm-glass { position: absolute; left: 5.6%; top: 3.7%; width: 88.8%; height: 75.2%; border-radius: 50%; overflow: hidden; background: rgb(var(--tone-2)); }
 .rm-glass img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .rm-glass canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
-.rm-hint { position: absolute; top: 63%; left: 50%; translate: -50% 0; margin: 0; padding: .4rem 1.1rem; border-radius: 99px; background: rgb(23 56 44 / .88); color: #fff; font-size: .88rem; white-space: nowrap; pointer-events: none; transition: opacity .5s; }
+.rm-hint { position: absolute; top: 63%; left: 50%; translate: -50% 0; margin: 0; padding: .4rem 1.1rem; border-radius: 99px; background: rgb(var(--c-deep) / .88); color: #fff; font-size: .88rem; white-space: nowrap; pointer-events: none; transition: opacity .5s; }
 .rm-hint.is-off { opacity: 0; }
 html:not(.js) .rm-hint { display: none; }
 
 /* چیدمان: متن و آینه کنار هم، نوار مزایا زیر هر دو؛ دسته‌ی آینه پشت نوار پنهان می‌شود */
 .demo-rokhara .fh--mirror { padding-bottom: clamp(1.25rem, 2.5vw, 2rem); }
 .demo-rokhara .fh--mirror .fh-grid { row-gap: 0; }
-.demo-rokhara .fh--mirror .fh-perks { position: relative; z-index: 1; grid-column: 1 / -1; margin-top: 0; background: #29493C; }
+.demo-rokhara .fh--mirror .fh-perks { position: relative; z-index: 1; grid-column: 1 / -1; margin-top: 0; background: rgb(var(--c-deep-2)); }
 @media (min-width: 640px) {
   .demo-rokhara .fh--mirror .fh-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: clamp(1.25rem, 4vw, 4rem); }
   .demo-rokhara .fh--mirror .fh-title { margin-block: .9rem .8rem; font-size: clamp(2.1rem, .9rem + 3.6vw, 4.5rem); }
@@ -59,49 +59,10 @@ html:not(.js) .rm-hint { display: none; }
   .rm-hint { top: 74%; font-size: .8rem; }
 }
 
-/* ۲) روتین با اسکرول؛ کلاس is-pinned را جاوااسکریپت می‌گذارد، فقط اگر محتوا در صفحه جا شود */
-.demo-rokhara .lookbook.is-pinned { height: 380vh; padding-block: 0; overflow: visible; transition: background-color .7s; background: rgb(var(--step-bg, var(--tone-2))); }
-.demo-rokhara .lookbook.is-pinned::before { content: none; }
-.demo-rokhara .lookbook.is-pinned[data-step="1"] { --step-bg: var(--tone-2); }
-.demo-rokhara .lookbook.is-pinned[data-step="2"] { --step-bg: var(--tone-3); }
-.demo-rokhara .lookbook.is-pinned[data-step="3"] { --step-bg: var(--tone-1); }
-.demo-rokhara .lookbook.is-pinned[data-step="4"] { --step-bg: var(--tone-5); }
-.demo-rokhara .is-pinned .lookbook-grid { position: sticky; top: var(--rt-top, 5rem); height: calc(100svh - var(--rt-top, 5rem)); align-items: center; }
-.demo-rokhara .is-pinned .hs { display: none; }
-.demo-rokhara .is-pinned .lookbook-media { position: relative; height: min(86%, 41rem); max-width: none; opacity: 1; transform: none; }
-.demo-rokhara .is-pinned .rt-shelf { position: absolute; inset-block: 0; inset-inline-end: 0; height: 100%; aspect-ratio: 4 / 5; max-width: 84%; border-radius: 28px; overflow: hidden; }
-.demo-rokhara .is-pinned .rt-shelf > img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; border-radius: 0; box-shadow: none; }
-.rt-lens { position: absolute; aspect-ratio: 3 / 4; translate: -50% -50%; border: 4px solid #D9B26F; border-radius: 50%; box-shadow: 0 0 0 999px rgb(23 56 44 / .26); }
-.rt-close { position: absolute; inset-inline-start: 0; top: -5%; width: 34%; max-width: 15rem; aspect-ratio: 3 / 4; border: 8px solid #17382C; border-radius: 50%; background: #17382C; overflow: hidden; }
-.rt-close img, .demo-rokhara .lookbook--warm .rt-close img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; border-radius: 0; box-shadow: none; }
-.lookbook:not(.is-pinned) :is(.rt-lens, .rt-close) { display: none; }
-.demo-rokhara .is-pinned .lookbook-body { opacity: 1; transform: none; padding: 0 !important; background: none; box-shadow: none; backdrop-filter: none; }
-.demo-rokhara .is-pinned .lookbook-body :is(.eyebrow, .text-muted) { display: none; }
-.demo-rokhara .is-pinned .look-list { display: grid; gap: 0; margin-top: 1rem; }
-.demo-rokhara .is-pinned .look-item { position: relative; padding-block: .55rem; padding-inline-start: 1.1rem; border: 0; border-radius: 0; background: none; box-shadow: none; opacity: .66; transition: opacity .35s; }
-.demo-rokhara .is-pinned .look-item.is-on, .demo-rokhara .is-pinned .look-item:is(:hover, :focus-within) { opacity: 1; }
-.demo-rokhara .is-pinned .look-item::before, .demo-rokhara .is-pinned .look-item::after { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: 5px; background: rgb(var(--c-accent-ink) / .2); }
-.demo-rokhara .is-pinned .look-item::after { background: rgb(var(--c-accent-ink)); transform-origin: top; transform: scaleY(var(--fill, 0)); }
-.demo-rokhara .is-pinned .look-num { display: none; }
-.demo-rokhara .is-pinned .look-item > img { width: 3rem; height: 3.7rem; object-fit: cover; }
-.demo-rokhara .is-pinned .look-total { margin-top: .75rem; }
-@media (max-width: 1023px) {
-  .demo-rokhara .is-pinned .lookbook-grid { grid-template-rows: minmax(0, 1fr) auto; align-content: stretch; gap: .75rem; padding-block: .9rem 5rem; }
-  .demo-rokhara .is-pinned .lookbook-media { height: 100%; min-height: 0; }
-  .demo-rokhara .is-pinned .rt-shelf { width: 100%; max-width: 100%; aspect-ratio: auto; }
-  .rt-close { width: min(25%, 12svh); top: .6rem; inset-inline-start: .6rem; border-width: 4px; }
-  .demo-rokhara .is-pinned .section-title { font-size: 1.35rem; }
-  .demo-rokhara .is-pinned .look-list { margin-top: .4rem; }
-  .demo-rokhara .is-pinned .look-item { padding-block: .1rem; }
-  .demo-rokhara .is-pinned .look-item > img { width: 2.1rem; height: 2.6rem; }
-  .demo-rokhara .is-pinned .look-info { font-size: .9rem; }
-  .demo-rokhara .is-pinned .look-total { margin-block: .3rem .5rem; padding-top: .3rem; }
-}
-
 /* ۳) رد رنگ پشت عکس محصول */
 .pd-gallery.has-smear { position: relative; }
 .pd-smear { position: absolute; z-index: 0; pointer-events: none; }
-html.demo-rokhara body .has-smear .pd-gallery-main { position: relative; z-index: 1; width: 76%; margin-inline: auto; box-shadow: 0 30px 50px -34px rgb(12 34 27 / .6); }
+html.demo-rokhara body .has-smear .pd-gallery-main { position: relative; z-index: 1; width: 76%; margin-inline: auto; box-shadow: 0 30px 50px -34px rgb(var(--c-deep) / .6); }
 .has-smear .pd-thumbs { position: relative; z-index: 1; justify-content: center; }
 html.demo-rokhara body .pd-add.is-shade, html.demo-rokhara body .pd-add.is-shade:hover { background: var(--shade); border-color: var(--shade); color: var(--shade-ink); transition: background-color .5s, color .3s, transform .25s; }
 
