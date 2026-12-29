@@ -239,16 +239,16 @@ html.demo-rokhara body .rq[data-time="pm"] .btn-primary:hover, html.demo-rokhara
 @media (prefers-reduced-motion: reduce) { .rq { transition: none; } .rq-shelf li { animation: none; } }
 
 /* کارت‌های پیشنهاد هفته: عکس با لبه‌ی موج‌دار روی کارت رنگی، سه محصول نمونه و دکمه‌ای که همه‌ی کارت را پوشش می‌دهد */
-html.demo-rokhara body .oc { --t: rgb(var(--tone-2)); --ink: rgb(var(--c-ink)); --soft: rgb(var(--c-muted)); --go: rgb(var(--c-deep)); border: 0; border-radius: 34px; background: var(--t); color: var(--ink); }
+html.demo-rokhara body .oc { --t: rgb(var(--tone-1)); --ink: rgb(var(--c-ink)); --soft: rgb(var(--c-muted)); --go: rgb(var(--c-deep)); border: 0; border-radius: 34px; background: var(--t); color: var(--ink); }
 html.demo-rokhara body .oc--sand { --t: rgb(var(--tone-1)); --soft: rgb(var(--c-muted)); }
-html.demo-rokhara body .oc--sun { --t: rgb(var(--tone-3)); --soft: rgb(var(--c-muted)); }
+html.demo-rokhara body .oc--sun { --t: rgb(var(--tone-1)); --soft: rgb(var(--c-muted)); }
 html.demo-rokhara body .oc--sage { --t: rgb(var(--tone-1)); --soft: rgb(var(--c-muted)); }
-html.demo-rokhara body .oc--lilac { --t: rgb(var(--tone-3)); --soft: rgb(var(--c-muted)); }
-html.demo-rokhara[data-theme="dark"] body .oc { --t: rgb(var(--tone-2)); --ink: #fff; --soft: rgb(var(--c-deep-ink)); --go: rgb(var(--c-soft)); }
+html.demo-rokhara body .oc--lilac { --t: rgb(var(--tone-1)); --soft: rgb(var(--c-muted)); }
+html.demo-rokhara[data-theme="dark"] body .oc { --t: rgb(var(--tone-1)); --ink: #fff; --soft: rgb(var(--c-deep-ink)); --go: rgb(var(--c-soft)); }
 html.demo-rokhara[data-theme="dark"] body .oc--sand { --t: rgb(var(--tone-1)); }
-html.demo-rokhara[data-theme="dark"] body .oc--sun { --t: rgb(var(--tone-3)); }
+html.demo-rokhara[data-theme="dark"] body .oc--sun { --t: rgb(var(--tone-1)); }
 html.demo-rokhara[data-theme="dark"] body .oc--sage { --t: rgb(var(--tone-1)); }
-html.demo-rokhara[data-theme="dark"] body .oc--lilac { --t: rgb(var(--tone-3)); }
+html.demo-rokhara[data-theme="dark"] body .oc--lilac { --t: rgb(var(--tone-1)); }
 .oc-photo { position: relative; display: block; flex: 1 1 auto; min-height: 17rem; overflow: hidden;
   --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' preserveAspectRatio='none'%3E%3Cpath d='M0 0H300V252C262 292 214 306 158 284 104 263 52 238 0 270Z'/%3E%3C/svg%3E");
   -webkit-mask: var(--wave) center / 100% 100% no-repeat; mask: var(--wave) center / 100% 100% no-repeat; }

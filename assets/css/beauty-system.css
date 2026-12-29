@@ -573,3 +573,5 @@ html.demo-rokhara .logo-name { white-space: nowrap; }
   html.demo-rokhara .cats-panel .cat-bubble-ring { max-width: 84%; margin-inline: auto; }
 }
 html.demo-rokhara .logo-tag { white-space: nowrap; }
+html.demo-rokhara .b-cat-foot { flex: 1; align-content: center; padding: .85rem 0 .55rem; }
+
