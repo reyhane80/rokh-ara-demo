@@ -86,8 +86,8 @@ var ROKH_MOTION = {
       if (auto && fog.width) {
         var p = clamp((now - auto.t) / 1500, 0, 1), w = fog.width, h = fog.height;
         var e = p < 0.5 ? 2 * p * p : 1 - Math.pow(2 - 2 * p, 2) / 2;
-        var x = w * (0.2 + 0.6 * e), y = h * (0.5 - 0.2 * Math.sin(e * Math.PI) + 0.03 * Math.sin(e * 9));
-        if (auto.x) wipe(auto.x, auto.y, x, y, w * 0.17);
+        var x = w * (0.2 + 0.6 * e), y = h * (0.66 - 0.15 * Math.sin(e * Math.PI) + 0.03 * Math.sin(e * 9));
+        if (auto.x) wipe(auto.x, auto.y, x, y, w * 0.23);
         auto.x = x; auto.y = y;
         if (p === 1) auto = null;
       }
@@ -124,7 +124,7 @@ var ROKH_MOTION = {
     var start = function () {
       build();
       if (still) {
-        wipe(fog.width * 0.25, fog.height * 0.36, fog.width * 0.75, fog.height * 0.36, fog.width * 0.24);
+        wipe(fog.width * 0.3, fog.height * 0.56, fog.width * 0.7, fog.height * 0.54, fog.width * 0.3);
       } else {
         var play = function (el, frames, o) { if (el && el.animate) el.animate(frames, Object.assign({ fill: 'backwards', easing: OUT }, o)); };
         play($('.rm-ring', box), [{ strokeDasharray: '1 1', strokeDashoffset: 1 }, { strokeDasharray: '1 1', strokeDashoffset: 0 }], { duration: 1100, easing: 'cubic-bezier(.65,0,.35,1)' });

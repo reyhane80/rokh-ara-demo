@@ -27,7 +27,7 @@ html.demo-rokhara body .fh--mirror .btn-outline:hover { background: #fff; color:
 .rm-glass { position: absolute; left: 5.6%; top: 3.7%; width: 88.8%; height: 75.2%; border-radius: 50%; overflow: hidden; background: rgb(var(--tone-2)); }
 .rm-glass img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .rm-glass canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
-.rm-hint { position: absolute; top: 63%; left: 50%; translate: -50% 0; margin: 0; padding: .4rem 1.1rem; border-radius: 99px; background: rgb(var(--c-deep) / .88); color: #fff; font-size: .88rem; white-space: nowrap; pointer-events: none; transition: opacity .5s; }
+.rm-hint { position: absolute; top: 68%; left: 50%; translate: -50% 0; margin: 0; padding: .4rem 1.1rem; border-radius: 99px; background: rgb(var(--c-deep) / .88); color: #fff; font-size: .88rem; white-space: nowrap; pointer-events: none; transition: opacity .5s; }
 .rm-hint.is-off { opacity: 0; }
 html:not(.js) .rm-hint { display: none; }
 
@@ -56,7 +56,7 @@ html:not(.js) .rm-hint { display: none; }
   .rm > svg { overflow: hidden; aspect-ratio: 430 / 526; height: auto; }
   .rm-handle { display: none; }
   .rm-glass { top: 4.5%; height: 91.5%; }
-  .rm-hint { top: 74%; font-size: .8rem; }
+  .rm-hint { top: 82%; font-size: .8rem; }
 }
 
 /* ۳) رد رنگ پشت عکس محصول */
